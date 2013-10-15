@@ -25,4 +25,4 @@ Note that you can also use the address [http://elkarbackup](http://elkarbackup) 
 
 After the installation, is highly recommended...
 * Change root user's password and email address (Users -> root)
-* Configure notification email server and protocol
+* Configure notification email server and protocol (Config -> Manage Parameters)
