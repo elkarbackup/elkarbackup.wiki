@@ -1,0 +1,28 @@
+# Elkarbackup installation guide
+
+## Debian Wheezy (7.0)
+
+1. Install some recommended packages:
+
+    `apt-get install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2`
+(Remember MySQL admin password!)
+
+2. Install the repository's key:
+
+    `wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -`
+
+3. Add this line to your _/etc/apt/sources.list_ file:
+
+    `deb http://elkarbackup.org/apt/debian wheezy main`
+
+4. Install Elkarbackup:
+
+    `apt-get install elkarbackup`
+
+Now you can access to Elkarbackup with: [http://ip-address/elkarbackup/app.php/login](http://ip-address/elkarbackup/app.php/login)
+
+Note that you can also use the address [http://elkarbackup](http://elkarbackup) but first you need to add your IP/name to your DNS/hosts file.
+
+After the installation, is highly recommended...
+* Change root user's password and email address (Users -> root)
+* Configure notification email server and protocol (+info)
