@@ -1,4 +1,4 @@
-### Debian/Ubuntu GNU/Linux client
+### Linux clients
 
 Client IP address: 192.168.1.12
 
