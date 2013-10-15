@@ -12,7 +12,7 @@ Connect via SSH to your Elkarbackup server and:
 
     `/net    -host    vers=3`
 
-    Note: "vers=3" is needed only if you have permissions problems with NFSv4
+    **Note**: _"vers=3"_ is needed only if you have permissions problems with NFSv4
 
 3. Check if it's already working:
 
@@ -20,7 +20,7 @@ Connect via SSH to your Elkarbackup server and:
 
 Your NFS resource will mount automagically. You should check if you have the correct permissions in this directory.
 
-Now you can configure your new backup location from web interface: "Config" -> "Manage backups locations"
+Now you can configure your new backup location from web interface: _"Config" -> "Manage backups locations"_
 
     Host: 192.168.1.10
     Directory: /mnt/vg1/elkarbackup/elkarbackup
