@@ -1,0 +1,26 @@
+NFS server:
+* Host: 192.168.1.10
+* Export: /mnt/vg1/elkarbackup/elkarbackup
+
+Connect via SSH to your Elkarbackup server and:
+
+1. Install autofs package:
+
+    `apt-get install autofs`
+
+2. Edit _/etc/auto.master_ file and uncomment next line:
+
+    `/net    -host    vers=3`
+
+    Note: "vers=3" is needed only if you have permissions problems with NFSv4
+
+3. Check if it's already working:
+
+    `ls /net/192.168.1.10/mnt/vg1/elkarbackup/elkarbackup`
+
+Your NFS resource will mount automagically. You should check if you have the correct permissions in this directory.
+
+Now you can configure your new backup location from web interface: "Config" -> "Manage backups locations"
+
+    > Host: 192.168.1.10
+    > Directory: /mnt/vg1/elkarbackup/elkarbackup
