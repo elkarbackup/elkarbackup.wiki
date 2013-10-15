@@ -1,6 +1,4 @@
-# Configuring clients/jobs
-
-## Debian/Ubuntu GNU/Linux client
+### Debian/Ubuntu GNU/Linux client
 
 Client IP address: 192.168.1.12
 
