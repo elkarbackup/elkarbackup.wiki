@@ -7,7 +7,7 @@
     `apt-get install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2`
 (Remember MySQL admin password!)
 
-2. Install the repository's key:
+2. Add package repository key:
 
     `wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -`
 
@@ -25,4 +25,4 @@ Note that you can also use the address [http://elkarbackup](http://elkarbackup) 
 
 After the installation, is highly recommended...
 * Change root user's password and email address (Users -> root)
-* Configure notification email server and protocol (+info)
+* Configure notification email server and protocol
