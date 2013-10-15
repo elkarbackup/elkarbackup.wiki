@@ -22,5 +22,5 @@ Your NFS resource will mount automagically. You should check if you have the cor
 
 Now you can configure your new backup location from web interface: "Config" -> "Manage backups locations"
 
-    > Host: 192.168.1.10
-    > Directory: /mnt/vg1/elkarbackup/elkarbackup
+    Host: 192.168.1.10
+    Directory: /mnt/vg1/elkarbackup/elkarbackup
