@@ -18,7 +18,7 @@ Connect via SSH to your Elkarbackup server and:
 
     `ls /net/192.168.1.10/mnt/vg1/elkarbackup/elkarbackup`
 
-Your NFS resource will mount automagically. You should check if you have the correct permissions in this directory.
+Your NFS resource will mount automagically. You should check if you have the [correct permissions](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting#when-i-try-to-restore-anything-i-have-an-error-404-not-found) in this directory.
 
 Now you can configure your new backup location from web interface: _"Config" -> "Manage backups locations"_
 
