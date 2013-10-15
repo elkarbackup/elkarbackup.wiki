@@ -1,6 +1,4 @@
-# Elkarbackup installation guide
-
-## Debian Wheezy (7.0)
+### Debian Wheezy (7.0)
 
 1. Install some recommended packages:
 
