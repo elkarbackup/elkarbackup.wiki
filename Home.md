@@ -6,5 +6,5 @@ Welcome to the elkarbackup wiki!
 * [Troubleshooting](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting)
 
 
-=== Develop ===
+### Develop
 * [Building DEB package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
