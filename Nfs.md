@@ -1,4 +1,6 @@
-NFS server:
+Saving backups to NFS directory
+
+Example NFS server:
 * Host: 192.168.1.10
 * Export: /mnt/vg1/elkarbackup/elkarbackup
 
