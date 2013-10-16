@@ -7,4 +7,4 @@ Welcome to the elkarbackup wiki!
 
 
 ### Develop
-* [Building DEB package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
+* [Building Debian package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
