@@ -3,7 +3,7 @@ Beste hizkuntzetan:
 <table>
     <tr>
         <td>English</td>
-        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Installation">Instalazioa</a></td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Installation">Installation</a></td>
     </tr>
     <tr>
         <td>Castellano</td>
