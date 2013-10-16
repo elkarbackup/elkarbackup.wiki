@@ -1,3 +1,18 @@
+In other languages:
+
+<table>
+    <tr>
+        <td>Euskara</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Instalazioa">Instalazioa</a></td>
+    </tr>
+    <tr>
+        <td>Castellano</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Instalación">Instalación</a></td>
+    </tr>
+</table>
+
+***
+
 ### Debian Wheezy (7.0)
 
 1. Install some recommended packages:
