@@ -1,3 +1,7 @@
+### Backup job fails: "permission denied (publickey,password)"
+
+You need to copy Public Key to the client ([+info](https://github.com/elkarbackup/elkarbackup/wiki/Configuration))
+
 ### I've changed 'parameters.yml' but it doesn't work
 
 After editing 'parameters.yml' you must clear the cache:
