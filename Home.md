@@ -4,3 +4,7 @@ Welcome to the elkarbackup wiki!
 * [Configuration](https://github.com/elkarbackup/elkarbackup/wiki/Configuration)
 * [Saving backups to NFS directory](https://github.com/elkarbackup/elkarbackup/wiki/NFS)
 * [Troubleshooting](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting)
+
+
+=== Develop ===
+* [Building DEB package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
