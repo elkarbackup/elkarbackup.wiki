@@ -1,3 +1,18 @@
+Beste hizkuntzetan:
+
+<table>
+    <tr>
+        <td>English</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Installation">Instalazioa</a></td>
+    </tr>
+    <tr>
+        <td>Castellano</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Instalación">Instalación</a></td>
+    </tr>
+</table>
+
+***
+
 ### Debian Wheezy (7.0)
 
 1. Gomendatutako hainbat pakete instalatu:
