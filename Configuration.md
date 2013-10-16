@@ -1,3 +1,18 @@
+In other languages:
+
+<table>
+    <tr>
+        <td>Euskara</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Konfigurazioa">Konfigurazioa</a></td>
+    </tr>
+    <tr>
+        <td>Castellano</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Configuración">Configuración</a></td>
+    </tr>
+</table>
+
+***
+
 ### Linux clients
 
 Client IP address: 192.168.1.12
