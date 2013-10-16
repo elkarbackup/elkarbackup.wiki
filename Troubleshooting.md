@@ -1,3 +1,10 @@
+### I've changed 'parameters.yml' but it doesn't work
+
+After editing 'parameters.yml' you must clear the cache:
+
+    /usr/share/elkarbackup/app/console cache:clear
+
+
 ### When I try to Restore anything I have an 'Error 404 Not Found'
 
 If your backup location directory is, for instance: /var/spool/elkarbackup
