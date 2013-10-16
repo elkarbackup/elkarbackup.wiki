@@ -1,3 +1,7 @@
+### Backup job fails: "rsync: command not found"
+
+You need to install rsync in the client ([+info](https://github.com/elkarbackup/elkarbackup/wiki/Configuration))
+
 ### Backup job fails: "permission denied (publickey,password)"
 
 You need to copy Public Key to the client ([+info](https://github.com/elkarbackup/elkarbackup/wiki/Configuration))
