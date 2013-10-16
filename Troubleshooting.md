@@ -1,19 +1,19 @@
-### Backup job fails: "rsync: command not found"
+### Backup job fails: "_rsync: command not found_"
 
 You need to install rsync in the client ([+info](https://github.com/elkarbackup/elkarbackup/wiki/Configuration))
 
-### Backup job fails: "permission denied (publickey,password)"
+### Backup job fails: "_permission denied (publickey,password)_"
 
 You need to copy Public Key to the client ([+info](https://github.com/elkarbackup/elkarbackup/wiki/Configuration))
 
-### I've changed 'parameters.yml' but it doesn't work
+### I've changed '_parameters.yml_' but it doesn't work
 
-After editing 'parameters.yml' you must clear the cache:
+After editing '_parameters.yml_' you must clear the cache:
 
     /usr/share/elkarbackup/app/console cache:clear
 
 
-### When I try to Restore anything I have an 'Error 404 Not Found'
+### When I try to Restore anything I have an '_Error 404 Not Found_'
 
 If your backup location directory is, for instance: /var/spool/elkarbackup
 
