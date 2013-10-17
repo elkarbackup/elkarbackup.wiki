@@ -11,31 +11,29 @@ Beste hizkuntzak:
     </tr>
 </table>
 
-Saving backups to NFS directory
-
-Example NFS server:
+Adibidez, NFS zerbitzari hau izanik:
 * Host: 192.168.1.10
 * Export: /mnt/vg1/elkarbackup/elkarbackup
 
-Connect via SSH to your Elkarbackup server and:
+Lehenik eta behin SSH bidez Elkarbackup zerbitzarira konektatu eta:
 
-1. Install autofs package:
+1. Instalatu autofs paketea:
 
     `apt-get install autofs`
 
-2. Edit _/etc/auto.master_ file and uncomment next line:
+2. Aldatu _/etc/auto.master_ fitxategia eta deskomentatu honako lerro hau:
 
     `/net    -host    vers=3`
 
     **Note**: _"vers=3"_ is needed only if you have permissions problems with NFSv4
 
-3. Check if it's already working:
+3. Begiratu eta jadanik badabilen:
 
     `ls /net/192.168.1.10/mnt/vg1/elkarbackup/elkarbackup`
 
-Your NFS resource will mount automagically. You should check if you have the [correct permissions](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting#when-i-try-to-restore-anything-i-have-an-error-404-not-found) in this directory.
+Gure NFS direktorioa automagikoki montatu beharko litzateke. Direktorio honetan [beharrezko baimenak](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting#when-i-try-to-restore-anything-i-have-an-error-404-not-found) ditugun konprobatzea gomendatzen da.
 
-Now you can configure your new backup location from web interface: _"Config" -> "Manage backups locations"_
+Orain bai, zure backu kokapen berria konfiguratu dezakezu web interfazetik: _"Konfigurazioa" -> "Backup kokapena kudeatu"_
 
     Host: 192.168.1.10
-    Directory: /mnt/vg1/elkarbackup/elkarbackup
+    Karpeta: /mnt/vg1/elkarbackup/elkarbackup
