@@ -1,3 +1,16 @@
+Other languages:
+
+<table>
+    <tr>
+        <td>Euskara</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Nfs">Nola gorde backupak NFS batean</a></td>
+    </tr>
+    <tr>
+        <td>Castellano</td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Nfs">Cómo guardar los backups en un NFS</a></td>
+    </tr>
+</table>
+
 Saving backups to NFS directory
 
 Example NFS server:
