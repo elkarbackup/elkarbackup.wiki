@@ -7,7 +7,7 @@ Beste hizkuntzak:
     </tr>
     <tr>
         <td>Castellano</td>
-        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Nfs">Cómo guardar los backups en un NFS</a></td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/C%C3%B3mo-guardar-los-backups-en-un-NFS">Cómo guardar los backups en un NFS</a></td>
     </tr>
 </table>
 
