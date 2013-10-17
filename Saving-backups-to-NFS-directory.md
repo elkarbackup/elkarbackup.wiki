@@ -3,7 +3,7 @@ Other languages:
 <table>
     <tr>
         <td>Euskara</td>
-        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Nfs">Nola gorde backupak NFS batean</a></td>
+        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Nola-gorde-backupak-NFS-batean">Nola gorde backupak NFS batean</a></td>
     </tr>
     <tr>
         <td>Castellano</td>
