@@ -25,7 +25,7 @@ Lehenik eta behin SSH bidez Elkarbackup zerbitzarira konektatu eta:
 
     `/net    -host    vers=3`
 
-    **Note**: _"vers=3"_ is needed only if you have permissions problems with NFSv4
+    **Note**: _"vers=3"_ jartzea beharrezkoa da NFSv4rekin baimen arazoak badituzu
 
 3. Begiratu eta jadanik badabilen:
 
