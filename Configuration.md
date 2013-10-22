@@ -47,6 +47,7 @@ Example:
     Policy: Default policy
     Use local permissions
     ```
+5. Execute now!
 
 ### Windows client
 
