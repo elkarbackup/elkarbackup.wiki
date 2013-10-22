@@ -15,7 +15,11 @@ Otros idiomas:
 
 ### Clientes Linux
 
-Dirección IP del cliente: 192.168.1.12
+```
+Ejemplo:
+    - Dirección IP del cliente: 192.168.1.12
+    - Directorio a respaldar: "/var/www"
+```
 
 1. "Configuración" -> "Gestionar parámetros" -> "Descargar" Public Key
 
@@ -25,25 +29,23 @@ Dirección IP del cliente: 192.168.1.12
 
     `apt-get install rsync`
 
-3. "Cliente" -> "Nuevo"
+3. Añadir nuevo cliente (_Cliente -> Nuevo_):
 
-    > Nombre: micliente
+    ```
+    Nombre: micliente
+    Url: root@192.168.1.12
+    Quota: -1
+    Está activo: SÍ
+    ```
 
-    > Url: root@192.168.1.12
+4. Añadir nueva tarea (_Agregar tarea_):
 
-    > Quota: -1
+    ```
+    Nombre: webroot
+    Path: /var/www
+    Está activo: SÍ
+    Política: Default policy
+    Usar permisos locales
+    ```
 
-    > Está activo: SÍ
-
-4. "Agregar tarea"
-
-    > Nombre: webroot
-
-    > Path: /var/www
-
-    > Está activo: SÍ
-
-    > Política: Default policy
-
-    > Usar permisos locales
-    
+5. Ejecutar ahora!
