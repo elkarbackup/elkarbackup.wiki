@@ -15,44 +15,46 @@ In other languages:
 
 ### Linux clients
 
-Client IP address: 192.168.1.12
+```
+Example:
+    - Client IP address: 192.168.1.12
+    - Directory to backup: "/var/www"
+```
 
 1. "Config" -> "Manage Parameters" -> "Download" Public Key
 
     `ssh-copy-id -i Publickey.pub root@192.168.1.12`
 
-2. Install Rsync in the client:
+2. Install Rsync **in the client**:
 
     `apt-get install rsync`
 
-3. "Clients" -> "New"
+3. Create new client (_Clients -> New_):
 
-    > Name: myclient
+    ```
+    Name: myclient
+    Url: root@192.168.1.12
+    Quota: -1
+    Is active: YES
+    ```
 
-    > Url: root@192.168.1.12
+4. Create new job (_Add Job_):
 
-    > Quota: -1
-
-    > Is active: YES
-
-4. "Add job"
-
-    > Name: webroot
-
-    > Path: /var/www
-
-    > Is active: YES
-
-    > Policy: Default policy
-
-    > Use local permissions
-    
+    ```
+    Name: webroot
+    Path: /var/www
+    Is active: YES
+    Policy: Default policy
+    Use local permissions
+    ```
 
 ### Windows client
 
 ```
-    Client IP address: 192.168.1.11
-    Elkarbackup IP address: 192.168.1.10
+Example:
+    - Client IP address: 192.168.1.11
+    - Elkarbackup IP address: 192.168.1.10
+    - Directory to backup: "C:\Backups"
 ```
 
 In the Windows machine:
@@ -94,6 +96,7 @@ In Elkarbackup:
     Name: mywindowsclient
     URL: 192.168.1.11:
     CUOTA: -1
+    Is active: YES
     ```
 
 2. Create new job (_Add Job_):
@@ -101,6 +104,8 @@ In Elkarbackup:
     ```
     Name: BackupFiles
     Path: myData
+    Is active: YES
+    Policy: Default policy
     ```
 
 3. Execute the job!
