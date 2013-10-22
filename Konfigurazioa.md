@@ -15,7 +15,11 @@ Beste hizkuntzak:
 
 ### Linux bezeroak
 
-Bezeroaren IP helbidea: 192.168.1.12
+```
+Adibidea:
+    - Bezeroaren IP helbidea: 192.168.1.12
+    - Kopiatzeko direktorioa: "/var/www"
+```
 
 1. "Konfigurazioa" -> "Kudeatu Parametroak" -> "Deskargatu" Public Key
 
@@ -25,25 +29,23 @@ Bezeroaren IP helbidea: 192.168.1.12
 
     `apt-get install rsync`
 
-3. "Bezeroak" -> "Berria"
+3. Sortu bezero berria (_Bezeroak -> Berria_):
 
-    > Izena: nirebezeroa
+    ```
+    Izena: nirebezeroa
+    Url: root@192.168.1.12
+    Quota: -1
+    Aktibo dago: BAI
+    ```
 
-    > Url: root@192.168.1.12
+4. Sortu lan berria (_Lan berria_):
 
-    > Quota: -1
+    ```
+    Izena: webroot
+    Path: /var/www
+    Aktibo dago: BAI
+    Politika: Default policy
+    Erabili baimen lokalak
+    ```
 
-    > Aktibo dago: BAI
-
-4. "Lan berria"
-
-    > Izena: webroot
-
-    > Path: /var/www
-
-    > Aktibo dago: BAI
-
-    > Politika: Default policy
-
-    > Erabili baimen lokalak
-    
+5. Exekutatu orain!
