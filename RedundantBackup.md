@@ -47,6 +47,7 @@ Example:
 
     ```
     cd /home/elkarnet/secondarybackup/
+    chmod 755 copyrepository.sh
     ./copyrepository.sh
     ```
    The script will import all data from Elkarbackup!
