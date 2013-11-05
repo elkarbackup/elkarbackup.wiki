@@ -13,18 +13,22 @@ Example:
     - Secondary Backup (SB): 192.167.1.20
 ```
 
-1. Create user 'elkarbackup' in the SB host:
+1. Install rsync client in the SB host:
+
+    `apt-get install rsync`
+
+2. Create user 'elkarbackup' in the SB host:
 
     `adduser elkarbackup`
 
-2. Generate RSA key:
+3. Generate RSA key:
 
     ```
     su - elkarbackup
     ssh-keygen -t rsa
     ```
 
-3. Show and copy the generated public key:
+4. Show and copy the generated public key:
 
     `cat /home/elkarbackup/.ssh/id_rsa.pub`
 
@@ -39,11 +43,11 @@ Example:
     6nDj+2UIG0pvqZ/dN0ZMdsCMX577e8ppkafMqgwGT3D7Af4gD9KninL3 ElkarBackup@Secundario
     ```
     
-4. Add new authorized key in Elkarbackup (_Config -> Repository backup script -> Add key_)
+5. Add new authorized key in Elkarbackup (_Config -> Repository backup script -> Add key_)
 
     Paste here the key copied in the step before.
 
-5. From the same place, download "Backup script". You can leave it in a new directory in your SB host and execute it:
+6. From the same place, download "Backup script". You can leave it in a new directory in your SB host and execute it:
 
     ```
     cd /home/elkarnet/secondarybackup/
@@ -52,4 +56,4 @@ Example:
     ```
    The script will import all data from Elkarbackup!
 
-6. If you want you can configure a Cron task for executing this script every day/week...
+7. If you want you can configure a Cron task for executing this script every day/week...
