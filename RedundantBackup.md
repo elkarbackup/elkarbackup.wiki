@@ -59,17 +59,18 @@ Example:
 ### Automating redundant copy task
 
 1. If you want you can configure a Cron task for executing this script every day/week:
-
-    `crontab -e -u elkarbackup`
-
-    For instance, I want to copy the repository every sunday at 10.00am, so I've let my cron like this:
     
     ```
+    crontab -e -u elkarbackup
+    
+    ### CRON - Start
     MAILTO=myusername@mydomain.com
+    # Elkarbackup Secondary Backup - Sunday 10.00am
     00 10 * * 0 cd /home/elkarbackup/secondarybackup && ./copyrepository.sh
+    ### CRON - End
     ```
 
-    *Note*: If you're not able to send emails from your server, you can use other SMTP server as smarthost:
+    *Note*: If you're not able to send emails from your server, you can use another SMTP server as smarthost:
     
     `dpkg-reconfigure exim4-config`
 
@@ -79,22 +80,22 @@ Example:
     
     Log in to your Elkarbackup main server and install wakeonlan:
     
-    `apt-get install wakeonlan`
+    ```
+    apt-get install wakeonlan
+    # Check it
+    wakeonlan -i 192.168.1.255 <MAC address>
+    ```
     
-    Test if it works:
-    
-    `wakeonlan -i 192.168.1.255 <MAC address>`
-    
-    Add a job for switching your SB computer on:
+    Add a job for switching your SB computer on before the script execution:
     
     ```
     crontab -e
-    ### Add this line
-    50 9 * * 0 wakeonlan -i 192.168.1.255 00:0f:43:3a:22
-    ###
-    ```
     
-    It will wake up your SB computer 10 minutes before script execution
+    ### CRON - Start
+    # Elkarbackup: switch Elkarbackup2 on - Sunday 9.50am
+    50 9 * * 0 wakeonlan -i 192.168.1.255 00:0f:43:3a:22
+    ### CRON - End
+    ```
 
 3. Finally, if we want to power off the computer after the copy:
     
