@@ -10,7 +10,7 @@ Elkarbackup includes a script that allows you backing up your backups:
 ```
 Example:
     - Elkarbackup IP address: 192.168.1.10
-    - Secondary Backup (SB): 192.167.1.20
+    - Secondary Backup (SB): 192.168.1.20
 ```
 
 1. Install rsync client in the SB host:
@@ -56,10 +56,46 @@ Example:
     ```
    The script will import all data from Elkarbackup!
 
-7. If you want you can configure a Cron task for executing this script every day/week...
+### Automating redundant copy task
 
-*Note*: if you can't send mails from your server, configure it with:
+1. If you want you can configure a Cron task for executing this script every day/week:
 
+    `crontab -e -u elkarbackup`
+
+    For instance, I want to copy the repository every sunday at 10.00am, so I've let my cron like this:
+    
+    ```
+    MAILTO=myusername@mydomain.com
+    00 10 * * 0 cd /home/elkarbackup/secondarybackup && ./copyrepository.sh
+    ```
+
+    *Note*: If you're not able to send emails from your server, you can use other SMTP server as smarthost:
+    
     `dpkg-reconfigure exim4-config`
 
-Select, for instance, "smarthost, without local mail".
+    (Select, for instance, "smarthost, without local mail" option)
+
+2. If you want, you can keep your SB computer powered off and switch it on only before execute the script using WoL protocol:
+    
+    Log in to your Elkarbackup main server and install wakeonlan:
+    
+    `apt-get install wakeonlan`
+    
+    Test if it works:
+    
+    `wakeonlan -i 192.168.1.255 <MAC address>`
+    
+    Add a job for switching your SB computer on:
+    
+    ```
+    crontab -e
+    ### Add this line
+    50 9 * * 0 wakeonlan -i 192.168.1.255 00:0f:43:3a:22
+    ###
+    ```
+    
+    It will wake up your SB computer 10 minutes before script execution
+
+3. Finally, if we want to power off the computer after the copy:
+    
+    `echo "shutdown" >> /home/elkarbackup/secondarybackup/copyrepository.sh`
