@@ -57,3 +57,9 @@ Example:
    The script will import all data from Elkarbackup!
 
 7. If you want you can configure a Cron task for executing this script every day/week...
+
+*Note*: if you can't send mails from your server, configure it with:
+
+    `dpkg-reconfigure exim4-config`
+
+Select, for instance, "smarthost, without local mail".
