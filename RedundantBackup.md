@@ -58,7 +58,7 @@ Example:
 
 ### Automating redundant copy task
 
-1. If you want you can configure a Cron task for executing this script every day/week:
+1. You can configure a Cron task for executing this script every day/week:
     
     ```
     crontab -e -u elkarbackup
