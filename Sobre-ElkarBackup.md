@@ -22,4 +22,5 @@ Este proyecto ha surgido gracias a la colaboración de [Tknika](http://www.tknik
 * [IMH](http://www.imh.es)
 * [Iurreta Institutua](http://www.iurreta-institutua.hezkuntza.net)
 * [Mendizabala Institutua](http://www.mendizabala.hezkuntza.net)
-* [Cebanc](http://www.cebanc.com/)
+* [Cebanc](http://www.cebanc.com)
+* [ULHI](http://www.ulhi.hezkuntza.net)
