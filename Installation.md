@@ -25,9 +25,13 @@ In other languages:
     `wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -`
 
 3. Add this line to your _/etc/apt/sources.list_ file:
-
+    
     `deb http://elkarbackup.org/apt/debian wheezy main`
-
+    
+    And update package index files:
+    
+    `apt-get update`
+    
 4. Install Elkarbackup:
 
     `apt-get install elkarbackup`
