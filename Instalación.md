@@ -28,7 +28,11 @@ En otros idiomas:
 3. Añade la siguiente línea a tu fichero _/etc/apt/sources.list_:
 
     `deb http://elkarbackup.org/apt/debian wheezy main`
-
+    
+    Y actualiza los índices:
+    
+    `apt-get update`
+    
 4. Instalar Elkarbackup:
 
     `apt-get install elkarbackup`
