@@ -1,6 +1,6 @@
 ## ¿Qué es ElkarBackup?
 
-Es un software de copias de seguridad. Ha sido desarrollado con el objetivo de facilitar la tarea de gestionar las copias de seguridad, manteniendo las funcionalidades más importantes.
+Es un software de copias de seguridad. Ha sido desarrollado con el objetivo de facilitar la gestión de las copias de seguridad de los servidores de nuestra organización.
 
 ElkarBackup es software libre y está basado, a su vez, en otras soluciones libres tales como:
 * [RSnapshot](http://www.rsnapshot.org/)
