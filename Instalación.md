@@ -45,4 +45,4 @@ Tras la instalación es altamente recomendable:
 * Cambiar la clave y la dirección email de 'root' (Usuarios -> Gestionar usuarios -> "root")
 * Configurar el servidor email y el protocolo (Config -> Gestionar parámetros)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/wiki-instalacion)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/instalacion)](https://github.com/igrigorik/ga-beacon)
