@@ -44,3 +44,6 @@ Elkarbackup-era sartu zaitezke honako helbide honen bitartez: [http://ip-address
 Behin instalazioa bukatuta, oso gomendagarria da honako hauek egitea:
 * Aldatu 'root' erabiltzailearen pasahitza eta email helbidea (Erabiltzaileak -> Kudeatu erabiltzaileak -> "root")
 * Konfiguratu email zerbitzaria eta protokoloa (Konfigurazioa -> Kudeatu Parametroak)
+
+
+[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/instalazioa)](https://github.com/igrigorik/ga-beacon)
