@@ -44,4 +44,4 @@ After the installation, is highly recommended:
 * Change root user's password and email address (Users -> Manage Users -> "root")
 * Configure notification email server and protocol (Config -> Manage Parameters)
 
-[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/wiki-installation)](https://github.com/igrigorik/ga-beacon)
+[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/installation)](https://github.com/igrigorik/ga-beacon)
