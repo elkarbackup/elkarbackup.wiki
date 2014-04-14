@@ -38,3 +38,7 @@ And restore the default permissions:
 
     setfacl g::r-x /var/spool/elkarbackup
     setfacl o::r-x /var/spool/elkarbackup
+
+### Is there a way to see the generated rsnapshot configuration file?
+
+Yes. Add "config" in your Job URL: _http://myelkarbackup/client/1/job/1/**config**_
