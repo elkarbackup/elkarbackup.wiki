@@ -12,6 +12,9 @@ After editing '_parameters.yml_' you must clear the cache:
 
     /usr/share/elkarbackup/app/console cache:clear
 
+### Job finished with error "File has vanished"
+
+Probably the error is caused by a temporary file. You can exclude the directory to avoid same error.
 
 ### When I try to Restore anything I have an '_Error 404 Not Found_'
 
