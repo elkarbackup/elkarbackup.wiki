@@ -45,3 +45,5 @@ And restore the default permissions:
 ### Is there a way to see the generated rsnapshot configuration file?
 
 Yes. Add "config" in your Job URL: _http://myelkarbackup/client/1/job/1/**config**_
+
+### Could someone explain to me, if this tool has the possibility to make an exact copy with permission in windows?
