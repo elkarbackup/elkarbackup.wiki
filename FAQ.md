@@ -49,3 +49,9 @@ Yes. Add "config" in your Job URL: _http://myelkarbackup/client/1/job/1/**config
 ### Can this tool make an exact copy of the permissions structure of windows?
 
 No, Rsync (Rsnapshot) does not preserve Windows files permissions.
+
+### Backup job fails: "_Lockfile /tmp/something.pid exists and so does its process, can not continue_"
+
+There is a pending job running linked to the same task. You can kill the process and remove the pid file. If you always have the same problem,
+
+ * Are you using _elkarbackup-deduplicate_ ? Disable it and try again
