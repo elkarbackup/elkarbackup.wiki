@@ -12,3 +12,5 @@
 
     `./makepackage.sh`
 
+
+Don't forget to increment de version number [debian/DEBIAN/control](https://github.com/elkarbackup/elkarbackup/blob/master/debian/DEBIAN/control)
