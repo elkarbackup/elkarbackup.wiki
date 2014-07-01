@@ -1,6 +1,11 @@
+Requirements:
+```
+git php5-cli curl acl lintian
+```
+
 1. Download latest version
 
-    `git clone git@github.com:elkarbackup/elkarbackup.git`
+    `git clone https://github.com/elkarbackup/elkarbackup.git`
 
     `cd elkarbackup`
 
@@ -12,5 +17,5 @@
 
     `./makepackage.sh`
 
-
-Don't forget to increment de version number [debian/DEBIAN/control](https://github.com/elkarbackup/elkarbackup/blob/master/debian/DEBIAN/control)
+**Warning**
+If you have an error related with preg_replace(), you need to change file RegisterKernelListenersPass.php. [More info](https://github.com/symfony/symfony/commit/b22d2ff925d25274b7c35a3a5678e1fcb696609b)
