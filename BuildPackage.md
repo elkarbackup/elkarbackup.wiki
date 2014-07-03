@@ -6,7 +6,7 @@ git php5-cli curl acl lintian
 1. Download latest version
 
 ```bash
-git clone https://github.com/elkarbackup/elkarbackup.git`
+git clone https://github.com/elkarbackup/elkarbackup.git
 cd elkarbackup
 ```
 
