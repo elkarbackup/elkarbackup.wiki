@@ -32,9 +32,10 @@ In other languages:
     
     `apt-get update`
  
-4. Enable mod_version in Apache:
+4. Enable mod_version in Apache (and restart the server):
   
    `a2enmod version`
+   `service apache2 restart`
    
 5. Install Elkarbackup:
 
