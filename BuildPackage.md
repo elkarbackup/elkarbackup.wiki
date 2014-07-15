@@ -1,6 +1,6 @@
 Requirements:
 ```
-git php5-cli curl acl lintian
+git php5-cli curl acl lintian fakeroot
 ```
 
 1. Download latest version
