@@ -45,7 +45,7 @@ Now you can access to Elkarbackup with: [http://ip-address/elkarbackup/app.php/l
 **Note**: you can also use the address [http://elkarbackup](http://elkarbackup) but first you need to add your IP/name to your DNS/hosts file.
 
 After the installation, is highly recommended:
-* Change root user's password and email address (Users -> Manage Users -> "root")
+* Change root user's password and email address (Users -> Show -> Users -> "root")
 * Configure notification email server and protocol (Config -> Manage Parameters)
 
 [![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/installation)](https://github.com/igrigorik/ga-beacon)
