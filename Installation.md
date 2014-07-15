@@ -31,8 +31,12 @@ In other languages:
     And update package index files:
     
     `apt-get update`
-    
-4. Install Elkarbackup:
+ 
+4. Enable mod_version in Apache:
+  
+   `a2enmod version`
+   
+5. Install Elkarbackup:
 
     `apt-get install elkarbackup`
 
