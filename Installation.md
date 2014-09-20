@@ -13,7 +13,8 @@ In other languages:
 
 ***
 
-### Debian Wheezy (7.0) (changes for Ubuntu 14.04 included in the descriptions)
+### Debian Wheezy (7.0) 
+(changes for Ubuntu 14.04 included in the descriptions)
 
 Execute all the commands as root:
 
