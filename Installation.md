@@ -13,7 +13,9 @@ In other languages:
 
 ***
 
-### Debian Wheezy (7.0)
+### Debian Wheezy (7.0) (changes for Ubuntu 14.04 included in the steps' descriptions)
+
+Execute all the commands as root:
 
 1. Install some recommended packages:
 
@@ -25,15 +27,17 @@ In other languages:
     `wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -`
 
 3. Add this line to your _/etc/apt/sources.list_ file:
-    
+    (in Debian Wheezy 7.0)
     `deb http://elkarbackup.org/apt/debian wheezy main`
+    (in Ubuntu 14.04)
+    `deb http://elkarbackup.org/apt/ubuntu trusty main`
     
     And update package index files:
     
     `apt-get update`
  
 4. Enable mod_version in Apache (and restart the server):
-  
+   (no need to enable this module in Ubuntu 14.04)
    `a2enmod version` && `service apache2 restart`
    
 5. Install Elkarbackup:
