@@ -28,6 +28,9 @@ Beste hizkuntzetan:
 3. Gehitu honako lerro hau zure _/etc/apt/sources.list_ fitxategian:
 
     `deb http://elkarbackup.org/apt/debian wheezy main`
+
+   Ubuntu 14.04-n:
+   `deb http://elkarbackup.org/apt/ubuntu trusty main`
     
     Eta eguneratu indizeak:
     
