@@ -9,6 +9,8 @@ sudo apt-get install git php5-cli curl acl lintian fakeroot
 ## Package version
 Don't forget to increment package version number on the file `debian/DEBIAN/control`
 
+You also should change login page version number: `src/Binovo/ElkarBackupBundle/Resources/views/Default/login.html.twig`
+
 ## Package generation
  - Download latest version
 ```bash
