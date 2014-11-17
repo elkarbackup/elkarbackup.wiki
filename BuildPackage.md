@@ -1,22 +1,27 @@
-Requirements:
+# Building Debian package
+
+## Requirements
+First of all, you need to have these packages installed:
 ```
-git php5-cli curl acl lintian fakeroot
+sudo apt-get install git php5-cli curl acl lintian fakeroot
 ```
 
-1. Download latest version
+## Package version
+Don't forget to increment package version number on the file `debian/DEBIAN/control`
 
+## Package generation
+ - Download latest version
 ```bash
 git clone https://github.com/elkarbackup/elkarbackup.git
 cd elkarbackup
 ```
-
-2. Bootstrap the application: this will install composer and dojo
+ - Bootstrap the application: this will install composer and dojo
 
 ```bash
 ./bootstrap.sh
 ```
 
-3. Create Debian package from source
+ - Create Debian package from source
 
 ```bash
 ./makepackage.sh
