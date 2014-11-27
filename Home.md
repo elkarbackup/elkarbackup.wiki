@@ -8,3 +8,7 @@ Welcome to the elkarbackup wiki!
 
 ### Develop
 * [Building Debian package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
+
+
+### Extra
+* [Finding files to restore](https://github.com/elkarbackup/elkarbackup/wiki/Finding-files)
