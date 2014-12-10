@@ -1,7 +1,9 @@
 You can download ready-to-use Virtual Machine
 
-* [IMG raw file for KVM-Proxmox (64-bit)](http://ftp.tknika.net/elkarbackup/ElkarBackupServerBase2GB1.0.9_64b.img) (2,1 G)
-* [VMDK file for VMWare (64-bit)](http://ftp.tknika.net/elkarbackup/ElkarBackupServerBase2GB1.0.9_64b.vmdk) (1,4 G)
+## Elkarbackup 1.1.2
+* [elkarbackup-1.1.2 OVA file for VirtualBox-VMWare (64-bit)](http://ftp.tknika.net/elkarbackup/elkarbackup64b-1.1.2-ova.tar.gz) (828 MB)
+* [elkarbackup-1.1.2 QCOW2 file for KVM-Proxmox (64-bit)](http://ftp.tknika.net/elkarbackup/elkarbackup64b-1.1.2-qcow2.tar.gz) (822 MB)
 
-
-[![Analytics](https://ga-beacon.appspot.com/UA-3914088-10/elkarbackup/DownloadVirtualMachine)](https://github.com/igrigorik/ga-beacon)
+## Old versions
+* [elkarbackup-1.0.23 OVA file for VirtualBox-VMWare (64-bit)](http://ftp.tknika.net/elkarbackup/elkarbackup64b-1.0.23-ova.tar.gz) (671 MB)
+* [elkarbackup-1.0.23 QCOW2 file for KVM-Proxmox (64-bit)](http://ftp.tknika.net/elkarbackup/elkarbackup64b-1.0.23-qcow2.tar.gz) (631 MB)
