@@ -1,4 +1,4 @@
-You can download ready-to-use Virtual Machine
+Download ready-to-use Virtual Machine
 
 ## Elkarbackup 1.1.2
 * [elkarbackup-1.1.2 OVA file for VirtualBox-VMWare (64-bit)](http://ftp.tknika.net/elkarbackup/elkarbackup64b-1.1.2-ova.tar.gz) (828 MB)
