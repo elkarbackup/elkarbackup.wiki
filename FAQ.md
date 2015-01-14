@@ -54,4 +54,8 @@ No, Rsync (Rsnapshot) does not preserve Windows files permissions.
 
 There is a pending job running linked to the same task. You can kill the process and remove the pid file. If you always have the same problem,
 
- * Are you using _elkarbackup-deduplicate_ ? Disable it and try again
+Are you using _elkarbackup-deduplicate_ ? Disable it and try again
+
+### Backup job fails with QUOTA EXCEEDED and I can't rerun the task
+
+You need to modify Quota option (Client edition). You can set -1 to disable quota.
