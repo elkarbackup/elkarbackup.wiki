@@ -59,3 +59,13 @@ Are you using _elkarbackup-deduplicate_ ? Disable it and try again
 ### Backup job fails with QUOTA EXCEEDED and I can't rerun the task
 
 You need to modify Quota option (Client edition). You can set -1 to disable quota.
+
+### Can I set a backup path with whitespaces?
+
+No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup point. Our advice is to put it inside a normalized directory name.
+
+### Can I use directories with spaces in exclude/include option?
+
+Yes. You should use backslashes: directory\ with\ spaces
+
+If you have a version older than 1.1.3 and it doesn't work, try with: 'directory with spaces'
