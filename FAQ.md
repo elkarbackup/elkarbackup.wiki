@@ -77,3 +77,4 @@ You can also use `?`: ```/tmp/Documents?and?Settings```
 ```sh
 /usr/share/elkarbackup/app/console elkarbackup:run_job <client-id> <job-id>
 ```
+It works even when the client/job is disabled (Not Active).
