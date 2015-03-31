@@ -70,8 +70,10 @@ Yes. You should use backslashes: directory\ with\ spaces
 
 If you have a version older than 1.1.3 and it doesn't work, try with: 'directory with spaces'
 
+You can also use `?`: ```/tmp/Documents?and?Settings```
+
 ### Is there a way to run a job from the command line?
 
 ```sh
-sudo /usr/share/elkarbackup/app/console elkarbackup:run_job <client-id> <job-id>
+/usr/share/elkarbackup/app/console elkarbackup:run_job <client-id> <job-id>
 ```
