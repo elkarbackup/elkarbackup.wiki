@@ -69,3 +69,9 @@ No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup
 Yes. You should use backslashes: directory\ with\ spaces
 
 If you have a version older than 1.1.3 and it doesn't work, try with: 'directory with spaces'
+
+### Is there a way to run a job from the command line?
+
+```sh
+sudo /usr/share/elkarbackup/app/console elkarbackup:run_job <client-id> <job-id>
+```
