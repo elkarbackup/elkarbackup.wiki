@@ -2,7 +2,7 @@
 
 ## 1.1.x
 * Scripts
- * -New environment variables-
+ * ~~New environment variables~~
 * UI improvements
  * ~~Main window: add new Run Now button~~
  * ~~Client and job edition: improve script selector~~
