@@ -10,6 +10,7 @@
 * [FAQ](https://github.com/elkarbackup/elkarbackup/wiki/FAQ)
 
 ### Roadmap
+* [Changelog](https://github.com/elkarbackup/elkarbackup/blob/master/CHANGELOG.md)
 * [Roadmap](https://github.com/elkarbackup/elkarbackup/wiki/Roadmap)
 * [Ideas](https://github.com/elkarbackup/elkarbackup/wiki/Ideas)
 
