@@ -10,6 +10,7 @@
  * ~~Policies: improve error messages~~
  * Main window: drop down button for actions
  * Grey buttons
+ * Hideable help panel
  * Static menu items (no drop down): Jobs, Policies, Scripts
 
 
