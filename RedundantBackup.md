@@ -1,6 +1,6 @@
-After you’ve got Elkarbackup server configured making backups of your files, **you should consider backing up your backups in other location**.
+After you’ve got Elkarbackup server configured making backups of your files, **you should consider duplicate your backups in other location**.
 
-Elkarbackup includes a script that allows you backing up your backups:
+Elkarbackup includes a script that allows you to duplicate your backups:
 * It will synchronize all backups from Elkarbackup to your Secondary Backup (SB)
 * It will dump Elkarbackup's MySQL data to elkarbackup.sql file
 * It will copy pre-scripts and post-scripts uploaded to "/var/spool/elkarbackup/uploads"
