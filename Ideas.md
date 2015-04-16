@@ -1,0 +1,1 @@
+* Option to restore the backup directly in the client's source path
