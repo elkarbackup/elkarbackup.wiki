@@ -8,9 +8,9 @@
  * ~~Client and job edition: improve script selector~~
  * ~~Client and job edition: remove multiple job edition~~
  * ~~Policies: improve error messages~~
- * Main window: dropdown button for actions
+ * Main window: drop down button for actions
  * Grey buttons
- * Static menu (if it's possible)
+ * Static menu items (no drop down): Jobs, Policies, Scripts
 
 
 ## 1.2.x
