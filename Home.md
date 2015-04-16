@@ -7,7 +7,7 @@
 * [Configuration](https://github.com/elkarbackup/elkarbackup/wiki/Configuration)
 * [Saving backups to NFS directory](https://github.com/elkarbackup/elkarbackup/wiki/Saving-backups-to-NFS-directory)
 * [Redundant Backup](https://github.com/elkarbackup/elkarbackup/wiki/RedundantBackup)
-* [Troubleshooting](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting)
+* [FaQ](https://github.com/elkarbackup/elkarbackup/wiki/FAQ)
 
 ### Roadmap
 * [Roadmap](https://github.com/elkarbackup/elkarbackup/wiki/Roadmap)
