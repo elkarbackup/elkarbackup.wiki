@@ -1,6 +1,5 @@
-Welcome to the elkarbackup wiki!
 
-### Demo
+### Try it!
 * [Download demo VM](https://github.com/elkarbackup/elkarbackup/wiki/DownloadVirtualMachine)
 
 ### Installation and Configuration
