@@ -1,14 +1,22 @@
 Welcome to the elkarbackup wiki!
 
+### Demo
+* [Download demo VM](https://github.com/elkarbackup/elkarbackup/wiki/DownloadVirtualMachine)
+
+### Installation and Configuration
 * [Installation](https://github.com/elkarbackup/elkarbackup/wiki/Installation)
 * [Configuration](https://github.com/elkarbackup/elkarbackup/wiki/Configuration)
 * [Saving backups to NFS directory](https://github.com/elkarbackup/elkarbackup/wiki/Saving-backups-to-NFS-directory)
+* [Redundant Backup](https://github.com/elkarbackup/elkarbackup/wiki/RedundantBackup)
 * [Troubleshooting](https://github.com/elkarbackup/elkarbackup/wiki/Troubleshooting)
 
+### Roadmap
+* [Roadmap](https://github.com/elkarbackup/elkarbackup/wiki/Roadmap)
+* [Ideas](https://github.com/elkarbackup/elkarbackup/wiki/Ideas)
 
-### Develop
+### Development
+* [Development environment](http://github.com/elkarbackup/elkarbackup/wiki/DevelopmentEnvironment)
 * [Building Debian package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
 
-
-### Extra
+### Tricks
 * [Finding files to restore](https://github.com/elkarbackup/elkarbackup/wiki/Finding-files)
