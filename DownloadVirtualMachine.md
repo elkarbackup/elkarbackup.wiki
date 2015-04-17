@@ -10,8 +10,14 @@
 
 ### Default VM configuration
 **Authentication**
+```
 user: root
 pass: root
+```
 
 **Network configuration**
+```
 IP: 10.0.2.15
+```
+
+Elkarbackup web interface url: http://ip-address/elkarbackup
