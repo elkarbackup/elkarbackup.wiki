@@ -1,3 +1,8 @@
+## Installation and Packaging
+* Instructions to install a generic package (tar.gz)
+* RPM package
+* BSD PBI package
+
 ## Client configuration
 * Option to check client connection (ssh, rsync, permissions...)
 * Option to copy the ssh public key to the clients
