@@ -20,4 +20,4 @@ pass: root
 IP: 10.0.2.15
 ```
 
-Elkarbackup web interface url: http://ip-address/elkarbackup
+Elkarbackup web interface url: [http://ip-address/elkarbackup](http://ip-address/elkarbackup)
