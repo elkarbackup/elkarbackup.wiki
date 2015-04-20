@@ -8,6 +8,7 @@
  * ~~Client and job edition: improve script selector~~
  * ~~Client and job edition: remove multiple job edition~~
  * ~~Policies: improve error messages~~
+ * ~~Support for custom SSH args (custom port) ~~
  * Main window: drop down button for actions
  * Grey buttons
  * Hideable help panel
@@ -18,6 +19,7 @@
 * Update DB schema
  * User preferences stored in the DB: language, log lines, help tab hidden, etc
  * General preferences (Parameters) stored in the DB: show background, mail from, etc
+ * Client configuration (Advanced), new fields: SSH args, Rsync args
  * Limited users (they can admin only some clients)
 * Static menu
 * Update Symfony version
