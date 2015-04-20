@@ -8,7 +8,7 @@
  * ~~Client and job edition: improve script selector~~
  * ~~Client and job edition: remove multiple job edition~~
  * ~~Policies: improve error messages~~
- * ~~Support for custom SSH args (custom port) ~~
+ * ~~Support for custom SSH args (custom port)~~
  * Main window: drop down button for actions
  * Grey buttons
  * Hideable help panel
