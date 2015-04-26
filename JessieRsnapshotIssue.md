@@ -9,7 +9,7 @@ If you want to use Debian Jessie you have several options:
 ## Option 1: Downgrade to Rsnapshot 1.3.1-3
 
 ```sh
-# Download de deb package
+# Download deb package
 wget http://snapshot.debian.org/archive/debian/20110720T033111Z/pool/main/r/rsnapshot/rsnapshot_1.3.1-3_all.deb
 # Installation
 dpkg -i rsnapshot_1.3.1-3_all.deb
