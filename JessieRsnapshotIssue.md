@@ -6,7 +6,7 @@ https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
 
 If you want to use Debian Jessie you have several options:
 
-## Downgrade to Rsnapshot 1.3.1-3
+## Option 1: Downgrade to Rsnapshot 1.3.1-3
 
 ```
 apt-get remove snapshot
@@ -14,15 +14,15 @@ wget http://snapshot.debian.org/archive/debian/20110720T033111Z/pool/main/r/rsna
 dpkg -i rsnapshot_1.3.1-3_all.deb
 ```
 
-## Patch current version
+## Option 2: Patch current version
 
 Follow these steps:
-1- Edit the file `/usr/bin/rsnapshot`
-2- Change the line 3459, removing the quotation marks
+ 1. Edit the file `/usr/bin/rsnapshot`
+ 2. Change the line 3459, removing the quotation marks
 
 More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc78094847026577586a3209799ece
 
-## Update to a newer version
+## Option 3: Update to a newer version
 
 TODO
 
