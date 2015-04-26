@@ -8,6 +8,7 @@
 * [Saving backups to NFS directory](https://github.com/elkarbackup/elkarbackup/wiki/Saving-backups-to-NFS-directory)
 * [Redundant Backup](https://github.com/elkarbackup/elkarbackup/wiki/RedundantBackup)
 * [FAQ](https://github.com/elkarbackup/elkarbackup/wiki/FAQ)
+* [Jessie && Rsnapshot issue](https://github.com/elkarbackup/elkarbackup/wiki/JessieRsnapshotIssue)
 
 ### Roadmap
 * [Changelog](https://github.com/elkarbackup/elkarbackup/blob/master/CHANGELOG.md)
