@@ -1,6 +1,6 @@
 # Debian Jessie and Rsnapshot issue
 
-Debian Jessie 8 default Rsnapshot version is 1.3.1-4. This version has an important bug and **Elkarbackup won't work with it**.
+In Debian Jessie the Rsnapshot version we have in the repository is 1.3.1-4. This version has an important bug and **Elkarbackup won't work with it**.
 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
 
@@ -14,11 +14,15 @@ wget http://snapshot.debian.org/archive/debian/20110720T033111Z/pool/main/r/rsna
 dpkg -i rsnapshot_1.3.1-3_all.deb
 ```
 
-# Patch current version
+## Patch current version
 
 Follow these steps:
 1- Edit the file `/usr/bin/rsnapshot`
 2- Change the line 3459, removing the quotation marks
 
 More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc78094847026577586a3209799ece
+
+## Update to a newer version
+
+TODO
 
