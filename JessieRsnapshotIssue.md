@@ -27,5 +27,9 @@ More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc780948470265
 
 ## Option 3: Update to a newer version
 
-TODO
-
+```sh
+# Download deb package
+wget https://launchpad.net/ubuntu/+source/rsnapshot/1.3.1-6ubuntu1/+build/6750119/+files/rsnapshot_1.3.1-6ubuntu1_all.deb
+# Installation
+dpkg -i rsnapshot_1.3.1-6ubuntu1_all.deb
+```
