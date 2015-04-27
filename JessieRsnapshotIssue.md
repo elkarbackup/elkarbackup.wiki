@@ -1,8 +1,6 @@
 # Debian Jessie and Rsnapshot issue
 
-In Debian Jessie the Rsnapshot version we have in the repository is 1.3.1-4. This version has an important bug and **Elkarbackup won't work with it**.
-
-https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
+In Debian Jessie the Rsnapshot version we have in the repository is 1.3.1-4. This version has an important bug [1] and **Elkarbackup won't work with it**.
 
 If you want to use Debian Jessie you have several options:
 
@@ -33,3 +31,6 @@ wget https://launchpad.net/ubuntu/+source/rsnapshot/1.3.1-6ubuntu1/+build/675011
 # Installation
 dpkg -i rsnapshot_1.3.1-6ubuntu1_all.deb
 ```
+
+1: 
+https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
