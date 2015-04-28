@@ -4,7 +4,7 @@ The Rsnapshot version available in Debian Jessie is the **1.3.1-4**. This versio
 
 ![Rsnapshot version warning screenshot](https://cloud.githubusercontent.com/assets/1846038/7338865/ead66282-ec59-11e4-90f1-7ff82ba84800.png)
 
-If you want to use Debian Jessie you have several options:
+If you want to use Elkarbackup in a Debian Jessie you have several options:
 
 ## Option 1 (recommended): Upgrade to Rsnapshot 1.3.1-6ubuntu1
 
