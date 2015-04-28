@@ -15,4 +15,4 @@
 ## Restore
 * Option to restore the backup directly in the client's source path
 * Option to restore (copy) the backup to an external USB hard disk
-* File search engine
+* File search engine (#53)
