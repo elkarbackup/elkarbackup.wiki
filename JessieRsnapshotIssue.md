@@ -13,7 +13,7 @@ This bug is fixed in Ubuntu Stable rsnapshot package, so we included it in our E
 deb http://elkarbackup.org/apt/debian jessie main
 ```
 
-Your Debian and rsnapshot will be upgraded automatically after the following commands:
+All your Debian system (included the *good* rsnapshot) will be upgraded automatically after the following commands:
 
 ```sh
 apt-get update
