@@ -20,7 +20,7 @@ apt-get update
 apt-get dist-upgrade
 ```
 
-If you don't use Elkarbackup repository (you installed Elkarbackup downloading the deb package manually) you can upgrade Rsnapshot following these steps:
+**If you don't use Elkarbackup repository** (you installed Elkarbackup downloading the deb package manually) you can upgrade Rsnapshot following these steps:
 
 ```sh
 # Download deb package
