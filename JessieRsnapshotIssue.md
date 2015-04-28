@@ -4,7 +4,32 @@ In Debian Jessie the Rsnapshot version we have in the repository is 1.3.1-4. Thi
 
 If you want to use Debian Jessie you have several options:
 
-## Option 1: Downgrade to Rsnapshot 1.3.1-3
+## Option 1 (recommended): Upgrade to Rsnapshot 1.3.1-6ubuntu1
+
+This bug is fixed in Ubuntu Stable rsnapshot package, so we included it in our Elkarbackup repository (only for Jessie). Just check your **sources.list** and change all `wheezy` to `jessie`:
+
+```sh
+# Elkarbackup repository
+deb http://elkarbackup.org/apt/debian jessie main
+```
+
+Your Debian and rsnapshot will be upgraded automatically after the following commands:
+
+```sh
+apt-get update
+apt-get dist-upgrade
+```
+
+If you don't use Elkarbackup repository (you installed Elkarbackup downloading the deb package manually) you can upgrade Rsnapshot following these steps:
+
+```sh
+# Download deb package
+wget https://launchpad.net/ubuntu/+source/rsnapshot/1.3.1-6ubuntu1/+build/6750119/+files/rsnapshot_1.3.1-6ubuntu1_all.deb
+# Installation
+dpkg -i rsnapshot_1.3.1-6ubuntu1_all.deb
+```
+
+## Option 2: Downgrade to Rsnapshot 1.3.1-3
 
 ```sh
 # Download deb package
@@ -15,7 +40,7 @@ dpkg -i rsnapshot_1.3.1-3_all.deb
 apt-mark hold rsnapshot
 ```
 
-## Option 2: Patch current version
+## Option 3: Patch current version
 
 Follow these steps:
  1. Edit the file `/usr/bin/rsnapshot`
@@ -23,14 +48,7 @@ Follow these steps:
 
 More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc78094847026577586a3209799ece
 
-## Option 3: Update to a newer version
 
-```sh
-# Download deb package
-wget https://launchpad.net/ubuntu/+source/rsnapshot/1.3.1-6ubuntu1/+build/6750119/+files/rsnapshot_1.3.1-6ubuntu1_all.deb
-# Installation
-dpkg -i rsnapshot_1.3.1-6ubuntu1_all.deb
-```
 
 1: 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
