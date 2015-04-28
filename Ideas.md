@@ -13,6 +13,6 @@
 * Duplicate a client, with its jobs
 
 ## Restore
-* Option to restore the backup directly in the client's source path
+* Option to restore the backup directly in the client's source path (#5)
 * Option to restore (copy) the backup to an external USB hard disk
 * File search engine (#53)
