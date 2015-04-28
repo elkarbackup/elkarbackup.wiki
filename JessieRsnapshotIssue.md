@@ -52,6 +52,8 @@ More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc780948470265
 
 
 
-1: 
+* 1: 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
-2: Starting from version 1.1.4
+* 2: Starting from version 1.1.4
+
+More info: https://github.com/elkarbackup/elkarbackup/issues/88
