@@ -1,6 +1,8 @@
 # Debian Jessie and Rsnapshot issue
 
-In Debian Jessie the Rsnapshot version we have in the repository is 1.3.1-4. This version has an important bug [1] and **Elkarbackup won't work with it**.
+The Rsnapshot version available in Debian Jessie is the **1.3.1-4**. This version has an important bug [1] and **Elkarbackup won't work with it**. That's why Elkarbackup will check the installed Rsnapshot version [2]:
+
+![Rsnapshot version warning screenshot](https://cloud.githubusercontent.com/assets/1846038/7338865/ead66282-ec59-11e4-90f1-7ff82ba84800.png)
 
 If you want to use Debian Jessie you have several options:
 
@@ -52,3 +54,4 @@ More info: https://github.com/ramLlama/rsnapshot/commit/b7886d7933bc780948470265
 
 1: 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=717451
+2: Starting from version 1.1.4
