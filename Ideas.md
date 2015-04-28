@@ -5,12 +5,12 @@
 
 ## Client configuration
 * Option to check client connection (ssh, rsync, permissions...)
-* Option to copy the ssh public key to the clients
-* Abort a job while it's running
+* Option to copy the ssh public key to the clients (#6)
+* Abort a job while it's running (#28)
 * Option to check client configuration ( [testing generated config file](http://rsnapshot.org/howto/1.2/rsnapshot-HOWTO.en.html#testing_your_config_file) )
 
 ## Client and Job management
-* Duplicate a client, with its jobs
+* Duplicate a client, with its jobs (#10)
 
 ## Restore
 * Option to restore the backup directly in the client's source path (#5)
