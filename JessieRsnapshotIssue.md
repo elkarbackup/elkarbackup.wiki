@@ -11,6 +11,12 @@ If you want to use Elkarbackup in a Debian Jessie you have several options:
 This bug is fixed in Ubuntu Stable rsnapshot package, so we included it in our Elkarbackup repository (only for Jessie). Just check your **sources.list** and change all `wheezy` to `jessie`:
 
 ```sh
+# Debian Jessie
+deb http://cdn.debian.net/debian jessie main contrib
+deb-src http://cdn.debian.net/debian jessie main contrib
+deb http://security.debian.org/ jessie/updates main contrib
+deb-src http://security.debian.org/ jessie/updates main contrib
+
 # Elkarbackup repository
 deb http://elkarbackup.org/apt/debian jessie main
 ```
