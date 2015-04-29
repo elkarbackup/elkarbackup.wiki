@@ -191,6 +191,7 @@ using 'root' as login and password.
 #### Notes
 Details on elkarbackup in FreeNAS:
 
+```
 The rsnapshot must run as root, because there are problems with permissions using ZFS.
 To do this simply clear the user's crontab elkarbackup and transfer to the root user.
 
@@ -211,6 +212,7 @@ and to restore in zip:
 I have the Elkarbackup running on a debian box too, is perfect, simple and very easy to use.
 
 To run it on FreeNAS there are several small adjustments need to be made, but I think I can keep up to date with the new versions.
+```
 
 ### After the installation
 
