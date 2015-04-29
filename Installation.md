@@ -74,7 +74,6 @@ Execute all the commands as root:
     `wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -`
 
 3. Add this line to your _/etc/apt/sources.list_ file:
-    (in Debian Wheezy 7.0)
     `deb http://elkarbackup.org/apt/debian wheezy main`
     (in Ubuntu 14.04)
     `deb http://elkarbackup.org/apt/ubuntu trusty main`
@@ -82,14 +81,42 @@ Execute all the commands as root:
     And update package index files:
     
     `apt-get update`
- 
-4. Enable mod_version in Apache (and restart the server):
-   (no need to enable this module in Ubuntu 14.04)
-   `a2enmod version` && `service apache2 restart`
    
-5. Install Elkarbackup:
+4. Install Elkarbackup:
 
     `apt-get install elkarbackup`
+
+### Ubuntu 14.04
+
+#### 1. Install these recommended packages:
+
+```sh
+apt-get install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2
+```
+Note: remember MySQL admin password!
+
+#### 2. Add package repository key:
+
+```sh
+wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
+```
+
+#### 3. Add this line to your `/etc/apt/sources.list` file:
+
+```sh
+deb http://elkarbackup.org/apt/debian trusty main`
+```
+And update package index files:
+    
+```sh
+apt-get update
+```
+
+#### 4. Install Elkarbackup:
+
+```sh
+apt-get install elkarbackup rsnapshot
+```
 
 
 ### After the installation
