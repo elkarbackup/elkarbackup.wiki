@@ -21,7 +21,7 @@ In other languages:
 3. FreeBSD
  1. [FreeNAS](https://github.com/elkarbackup/elkarbackup/wiki/Installation#freenas)
 
-[After the installation]()
+[After the installation](https://github.com/elkarbackup/elkarbackup/wiki/Installation#after-the-installation)
 
 ***
 
@@ -54,9 +54,10 @@ apt-get update
 #### 4. Install Elkarbackup:
 
 ```sh
-apt-get install elkarbackup
+apt-get install elkarbackup rsnapshot
 ```
 
+***
 
 ### Debian Wheezy (7.0) 
 (changes for Ubuntu 14.04 included in the descriptions)
