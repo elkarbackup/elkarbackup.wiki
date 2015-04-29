@@ -127,117 +127,66 @@ apt-get install elkarbackup
 Adriano Mormul
 https://groups.google.com/forum/#!topic/elkarbackup-users/M2sozDgFboM
 
+```
     1. First of all I installed elkarbackup on a server with debian linux, it served as a model for installation in jail.
-
- 
-
-    3. After I created a standard jail in FreeNAS
-
- 
-
-    4. Within this jail, I installed the ports: bash, rsync, rsnapshot, apache24, mod_php5, php5_extensions, php5_fileinfo and mysql.
-
- 
-
-    5. In the debian host , using webmin (he's very good to do it), I checked all the folders and files installed by debian elkarbackup package and copied exactly in the same locations within the jail. (This is not the correct way to install software on FreeBSD, but for now solve the problem)
-
- 
-
-    6. I created the elkarbackup user with the same user properties of debian server, but using bash as user shell ( important to run the cron job )
-
- 
-
-    7. After this I drew the elkarbackup.deb package and checked the postinst file, where are the package configuration scripts.
-
- 
-
-    8. After creating the elkarbackup database in mysql (elkarbackup database, elkarbackup user and password elkarbackup) performed this part of the scripts:
-
+    2. After I created a standard jail in FreeNAS
+    3. Within this jail, I installed the ports: bash, rsync, rsnapshot, apache24, mod_php5, php5_extensions, php5_fileinfo and mysql.
+    4. In the debian host , using webmin (he's very good to do it), I checked all the folders and files installed by debian elkarbackup package and copied exactly in the same locations within the jail. (This is not the correct way to install software on FreeBSD, but for now solve the problem)
+    5. I created the elkarbackup user with the same user properties of debian server, but using bash as user shell ( important to run the cron job )
+    6. After this I drew the elkarbackup.deb package and checked the postinst file, where are the package configuration scripts.
+    7. After creating the elkarbackup database in mysql (elkarbackup database, elkarbackup user and password elkarbackup) performed this part of the scripts:
 
 php /usr/share/elkarbackup/app/console doctrine:migrations:migrate --no-interaction
-
 php /usr/share/elkarbackup/app/console elkarbackup:create_admin
-
 php /usr/share/elkarbackup/app/console cache:clear
-
 php /usr/share/elkarbackup/app/console assetic:dump
-
 rm -rf /var/lib/elkarbackup/sessions/*
 
-
-9. In the folder /usr/local/etc/apache24/Includes, created a con elkarbackup.conf file the following content:
+    8. In the folder /usr/local/etc/apache24/Includes, created a con elkarbackup.conf file the following content:
 
 Alias /elkarbackup /usr/share/elkarbackup/web
-
 <Directory "/usr/share/elkarbackup/web/">
-
    RewriteEngine On
-
    RewriteCond %{REQUEST_FILENAME} !-f
-
    RewriteRule ^(.*)$ /elkarbackup/app.php [QSA,L]
-
    AllowOverride None
-
    <IfVersion >= 2.3>
-
        Require all granted
-
    </IfVersion>
-
    <IfVersion < 2.3>
-
        Allow from All
-
    </IfVersion>
-
 </Directory>
 
 <VirtualHost *:80>
-
     ServerAdmin webmaster@localhost
-
     ServerName elkarbackup
-
-
     DocumentRoot /usr/share/elkarbackup/web
-
-
     <directory /usr/share/elkarbackup/web>
-
         RewriteEngine On
-
         RewriteCond %{REQUEST_FILENAME} !-f
-
         RewriteRule ^(.*)$ app.php [QSA,L]
-
         AllowOverride None
-
     </directory>
-
     ErrorLog /var/log/elkarbackup.error.log
-
-
     # Possible values include: debug, info, notice, warn, error, crit,
-
     # alert, emerg.
-
     LogLevel warn
-
 </VirtualHost>
 
 
-10. I added the following entry in the elkarbackup  user crontab:
+    9. I added the following entry in the elkarbackup  user crontab:
 
 * * * * * /usr/share/elkarbackup/app/console elkarbackup:tick
 
-11. When trying to run the jobs for the first time appeared several errors about not found commands, such as rsnapshot and rsync on linux they live in /usr/bin but in freebsd in /usr/local/bin.
+    10. When trying to run the jobs for the first time appeared several errors about not found commands, such as rsnapshot and rsync on linux they live in /usr/bin but in freebsd in /usr/local/bin.
 So I just created symbolic links to solve the problem.
 
-9. Some problems occurred with permissions that can be easily solved with chmods and chowns.
+    11. Some problems occurred with permissions that can be easily solved with chmods and chowns.
 
-10. After restarting apache, elkarbackup will be available at http: //jail's ip address
+    12. After restarting apache, elkarbackup will be available at http: //jail's ip address
 using 'root' as login and password.
+```
 
 #### Notes
 Details on elkarbackup in FreeNAS:
