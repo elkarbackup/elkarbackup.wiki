@@ -12,6 +12,9 @@
 ## Client and Job management
 * Duplicate a client, with its jobs (#10)
 
+## Scripts
+* Option to show/add directly official scripts (from the project elkarbackup-scripts)
+
 ## Restore
 * Option to restore the backup directly in the client's source path (#5)
 * Option to restore (copy) the backup to an external USB hard disk
