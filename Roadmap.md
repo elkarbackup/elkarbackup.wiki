@@ -23,4 +23,4 @@
  * Limited users (they can admin only some clients)
 * Static menu
 * Update Symfony version
-* Update Dojo version
+* Update Dojo version. Optional: use jQuery and Bootstrap JS instead
