@@ -1,7 +1,7 @@
 
 ## Add new virtual host
 
-/etc/apache2/sites-available/elkarbackup-ssl.conf
+We need to create a new file `/etc/apache2/sites-available/elkarbackup-ssl.conf` with the content below:
 
 ```
 <VirtualHost *:443>
