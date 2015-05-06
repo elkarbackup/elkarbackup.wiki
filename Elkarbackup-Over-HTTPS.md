@@ -1,6 +1,5 @@
 
-
-## Add new vhost elkarbackup-ssl
+## Add new virtual host
 
 /etc/apache2/sites-available/elkarbackup-ssl.conf
 
@@ -33,10 +32,7 @@
 </VirtualHost>
 ```
 
-a2enmod ssl
-a2ensite elkarbackup-ssl.conf (in Wheezy)
-a2ensite elkarbackup-ssl (in Jessie)
-
+## Enable the SSL module and the new vhost
 
 In Debian **Jessie**:
 
