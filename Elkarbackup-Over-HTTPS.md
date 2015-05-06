@@ -1,15 +1,4 @@
-## Testing
 
-In Debian Jessie:
-
-```sh
-sudo su
-a2ensite default-ssl
-a2enmod ssl
-service apache2 restart
-```
-
-https://ip-address/elkarbackup
 
 ## Add new vhost elkarbackup-ssl
 
@@ -47,3 +36,28 @@ https://ip-address/elkarbackup
 a2enmod ssl
 a2ensite elkarbackup-ssl.conf (in Wheezy)
 a2ensite elkarbackup-ssl (in Jessie)
+
+
+In Debian **Jessie**:
+
+```sh
+sudo su
+a2enmod ssl
+a2ensite default-ssl
+a2ensite elkarbackup-ssl
+service apache2 restart
+```
+
+
+In Debian **Wheezy**:
+
+```sh
+sudo su
+a2enmod ssl
+a2ensite default-ssl.conf
+a2ensite elkarbackup-ssl.conf
+service apache2 restart
+```
+
+The HTTPS access should be already available!
+https://ip-address/elkarbackup
