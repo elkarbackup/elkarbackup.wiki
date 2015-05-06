@@ -21,7 +21,7 @@ deb-src http://security.debian.org/ jessie/updates main contrib
 deb http://elkarbackup.org/apt/debian jessie main
 ```
 
-All your Debian system (included the *correct* rsnapshot version) will be upgraded automatically after the following commands:
+All your Debian system (included rsnapshot) will be upgraded automatically after the following commands:
 
 ```sh
 apt-get update
