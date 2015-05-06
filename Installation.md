@@ -43,7 +43,7 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 #### 3. Add this line to your `/etc/apt/sources.list` file:
 
 ```sh
-deb http://elkarbackup.org/apt/debian jessie main`
+deb http://elkarbackup.org/apt/debian jessie main
 ```
 And update package index files:
     
@@ -76,7 +76,7 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 #### 3. Add this line to your `/etc/apt/sources.list` file:
 
 ```sh
-deb http://elkarbackup.org/apt/debian wheezy main`
+deb http://elkarbackup.org/apt/debian wheezy main
 ```
 And update package index files:
     
@@ -108,7 +108,7 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 #### 3. Add this line to your `/etc/apt/sources.list` file:
 
 ```sh
-deb http://elkarbackup.org/apt/debian trusty main`
+deb http://elkarbackup.org/apt/debian trusty main
 ```
 And update package index files:
     
