@@ -7,7 +7,7 @@ We need to create a new file `/etc/apache2/sites-available/elkarbackup-ssl.conf`
 <VirtualHost *:443>
     ServerAdmin webmaster@localhost
     ServerName elkarbackup
-    ServerAlias elkarbackup.tknika.net
+    ServerAlias elkarbackup.mydomain.com
 
     DocumentRoot /usr/share/elkarbackup/web
 
