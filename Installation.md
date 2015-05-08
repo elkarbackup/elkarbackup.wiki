@@ -108,7 +108,7 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 #### 3. Add this line to your `/etc/apt/sources.list` file:
 
 ```sh
-deb http://elkarbackup.org/apt/debian trusty main
+deb http://elkarbackup.org/apt/ubuntu trusty main
 ```
 And update package index files:
     
