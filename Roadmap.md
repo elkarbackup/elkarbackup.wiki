@@ -25,3 +25,4 @@
 * Update Symfony version
 * Update Dojo version
  * Optional: use jQuery and Bootstrap JS instead
+* Real-time job and log status (with Socket.io?)
