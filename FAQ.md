@@ -62,12 +62,16 @@ You need to modify Quota option (Client edition). You can set -1 to disable quot
 
 ### Can I set a backup path with whitespaces?
 
+```
+NOTE: It seems that this issue is fixed in RSnapshot 1.4
+```
+
 No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup point. Our advice is to put it inside a normalized directory name.
 
 ### Can I use directories with spaces in exclude/include option?
 
 ```
-NOTE: this will change in version 1.1.5
+NOTE: this will change in ElkarBackup 1.1.5
 
 The recommended way is using the quotation mark: /tmp/Documents?and?Settings
 ```
