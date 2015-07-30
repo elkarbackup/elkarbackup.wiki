@@ -66,6 +66,12 @@ No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup
 
 ### Can I use directories with spaces in exclude/include option?
 
+```
+NOTE: this will change in version 1.1.5
+
+The recommended way is using the quotation mark: /tmp/Documents?and?Settings
+```
+
 Yes. You should use backslashes: directory\ with\ spaces
 
 If you have a version older than 1.1.3 and it doesn't work, try with: 'directory with spaces'
