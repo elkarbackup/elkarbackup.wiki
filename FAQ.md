@@ -88,3 +88,11 @@ You can also use `?`: ```/tmp/Documents?and?Settings```
 /usr/share/elkarbackup/app/console elkarbackup:run_job <client-id> <job-id>
 ```
 It works even when the client/job is disabled (Not Active).
+
+### Can I stop a backup job from command line?
+
+Yes, you can.
+
+```sh
+/usr/share/elkarbackup/app/console elkarbackup:stop_job <client-id> <job-id>
+```
