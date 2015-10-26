@@ -25,6 +25,7 @@ sudo apt-get install php5-sqlite
 
 # That would be the good way:
 #php app/console doctrine:migrations:migrate
+#sudo php app/console elkarbackup:create_admin
 
 # If it doesn't work, try downloading a ready-to-work elkarbackup.sqlite file
 # TODO
