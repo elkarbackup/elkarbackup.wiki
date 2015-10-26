@@ -23,10 +23,9 @@ dbal:
 # Install php5-sqlite
 sudo apt-get install php5-sqlite
 
-# That would be the good way, but it doesn't work
-#php app/console doctrine:schema:update --force
+# That would be the good way:
 #php app/console doctrine:migrations:migrate
 
-# So download a ready-to-work elkarbackup.sqlite file
+# If it doesn't work, try downloading a ready-to-work elkarbackup.sqlite file
 # TODO
 ```
