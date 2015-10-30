@@ -66,7 +66,7 @@ You need to modify Quota option (Client edition). You can set -1 to disable quot
 NOTE: It seems that this issue is fixed in RSnapshot 1.4
 ```
 
-No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup point. Our advice is to put it inside a normalized directory name.
+No. RSnapshot 1.3.1 doesn't allow special characters on snapshots root or backup point. Our advice is to put it inside a normalized directory name. You can fix that using symbolic links. Yes, also on Windows: `mklink /j h:\mydir "h:\My Directory"`
 
 ### Can I use directories with spaces in exclude/include option?
 
