@@ -16,7 +16,7 @@ After editing '_parameters.yml_' you must clear the cache:
 
 Probably the error is caused by a temporary file. You can exclude the directory to avoid same error.
 
-### When I try to Restore anything I have an '_Error 404 Not Found_'
+### Restore button is disabled or it doesn't work (I have an '_Error 404 Not Found_')
 
 If your backup location directory is, for instance: /var/spool/elkarbackup
 
@@ -33,7 +33,7 @@ You must have something like that:
     group::r-x
     other::r-x
 
-Else, remove all extended ACL entries:
+Otherwise, fix it removing all extended ACL entries:
 
     setfacl -bn /var/spool/elkarbackup
 
