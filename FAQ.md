@@ -52,9 +52,10 @@ No, Rsync (Rsnapshot) does not preserve Windows files permissions.
 
 ### Backup job fails: "_Lockfile /tmp/something.pid exists and so does its process, can not continue_"
 
-There is a pending job running linked to the same task. You can kill the process and remove the pid file. If you always have the same problem,
+There is a pending job running linked to the same task. You can kill the process and remove the pid file. If you always have the same problem, check the following possible causes:
 
-Are you using _elkarbackup-deduplicate_ ? Disable it and try again
+- This issue can be caused by a bad schedule. You should know that Elkarbackup will automatically manage multiple task levels related to one job (hourly, daily, monthly, etc) when they are scheduled the same day and **at the same time** (#106).
+- Are you using _elkarbackup-deduplicate_ ? Disable it and try again
 
 ### Backup job fails with QUOTA EXCEEDED and I can't rerun the task
 
