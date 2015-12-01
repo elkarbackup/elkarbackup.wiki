@@ -54,7 +54,7 @@ No, Rsync (Rsnapshot) does not preserve Windows files permissions.
 
 There is a pending job running linked to the same task. You can kill the process and remove the pid file. If you always have the same problem, check the following possible causes:
 
-- This issue can be caused by a bad schedule. You should know that Elkarbackup will automatically manage multiple task levels related to one job (hourly, daily, monthly, etc) when they are scheduled the same day and **at the same time**. Otherwise, it might be a conflict if the first task didn't finish before the second one start time (#106).
+- This issue can be caused by a bad schedule. You should know that Elkarbackup will automatically manage multiple task levels related to one job (hourly, daily, monthly, etc) when they are scheduled the same day and **at the same time**. If they have different time configured, it might be a conflict if the first task didn't finish before the second one start time (#106).
 - Are you using _elkarbackup-deduplicate_ ? Disable it and try again
 
 ### Backup job fails with QUOTA EXCEEDED and I can't rerun the task
