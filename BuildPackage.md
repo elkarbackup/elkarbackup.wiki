@@ -11,6 +11,17 @@ Don't forget to increment package version number on the file `debian/DEBIAN/cont
 
 You also should change login page version number: `src/Binovo/ElkarBackupBundle/Resources/views/Default/login.html.twig`
 
+## Changelog
+
+We need to generate a changelog valid for Debian:
+
+```sh
+# if dhc is not installed: apt-get install devscripts
+dch -v 1.2.0 -m
+```
+
+It will generate a changelog file under DEBIAN directory.
+
 ## Package generation
  - Download latest version
 ```bash
