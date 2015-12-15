@@ -17,7 +17,7 @@
  * General preferences (Parameters) stored in the DB: show background, mail from, etc
  * Client configuration (Advanced), new fields: SSH args, Rsync args
  * Limited users (they can admin only some clients [#32](../issues/32))
-* ~~Update Symfony version to 1.8 LTS until Nov. 2018 (PR #117)~~
+* ~~Update Symfony version to 1.8 LTS until Nov. 2018 (PR [#117](../pull/17))~~
 * Update Dojo version from 1.8.1 to 1.10
  * Optional: use jQuery and Bootstrap JS instead
 * Real-time job and log status (with Socket.io?)
