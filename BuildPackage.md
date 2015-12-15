@@ -18,6 +18,8 @@ We need to generate a changelog valid for Debian:
 ```sh
 # if dhc is not installed: apt-get install devscripts
 dch -v 1.2.0 -m
+cd debian/
+mv changelog DEBIAN/
 ```
 
 It will generate a changelog file under DEBIAN directory.
