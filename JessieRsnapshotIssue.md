@@ -8,24 +8,18 @@ If you want to use Elkarbackup in a Debian Jessie you have several options:
 
 ## Option 1 (recommended): Upgrade to Rsnapshot 1.3.1-6ubuntu1
 
-This bug is fixed in Ubuntu Stable rsnapshot package, so we included it in our Elkarbackup repository (only for Jessie). Just check your **sources.list** and change all `wheezy` to `jessie`:
+This bug is fixed in Ubuntu Stable rsnapshot package, so we included it in our Elkarbackup repository (only for Jessie). Just check your **sources.list**:
 
 ```sh
-# Debian Jessie
-deb http://cdn.debian.net/debian jessie main contrib
-deb-src http://cdn.debian.net/debian jessie main contrib
-deb http://security.debian.org/ jessie/updates main contrib
-deb-src http://security.debian.org/ jessie/updates main contrib
-
 # Elkarbackup repository
 deb http://elkarbackup.org/apt/debian jessie main
 ```
 
-All your Debian system (included rsnapshot) will be upgraded automatically after the following commands:
+Rsnapshot will be upgraded automatically after the following commands:
 
 ```sh
 apt-get update
-apt-get dist-upgrade
+apt-get install rsnapshot
 ```
 
 **If you don't use Elkarbackup repository** (you installed Elkarbackup downloading the deb package manually) you can upgrade Rsnapshot following these steps:
