@@ -13,7 +13,7 @@ You also should change login page version number: `src/Binovo/ElkarBackupBundle/
 
 ## Changelog
 
-We need to generate a changelog valid for Debian:
+We need to generate a valid changelog for Debian:
 
 ```sh
 # if dhc is not installed: apt-get install devscripts
