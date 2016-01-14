@@ -16,11 +16,11 @@
 * ~~Tahoe storage support~~
 * Update DB schema
  * ~~User preferences stored in the DB: language, log lines, help tab hidden, etc~~
- * General preferences (Parameters) stored in the DB: show background, mail from, etc
  * ~~Client configuration (Advanced), new fields: SSH args~~
  * ~~Limited users (they can admin only some clients [#32](../issues/32))~~
-* Delayed: Real-time job and log status (with Socket.io?)
+ * General preferences (Parameters) stored in the DB: show background, mail from, etc
+* ~~Static menu items (no drop down): Jobs, Policies, Scripts~~
 * Main window: drop down button for actions
 * Grey buttons
 * Hideable help panel
-* ~~Static menu items (no drop down): Jobs, Policies, Scripts~~
+* Not sure: Real-time job and log status (with Socket.io?)
