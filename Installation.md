@@ -18,6 +18,7 @@ In other languages:
  1. [Debian Jessie 8.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-jessie-80)
  2. [Debian Wheezy 7.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-wheezy-70)
  3. [Ubuntu 14.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1404-lts)
+ 4. [Ubuntu 16.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1604-lts)
 3. FreeBSD
  1. [FreeNAS](https://github.com/elkarbackup/elkarbackup/wiki/Installation#freenas)
 
@@ -109,6 +110,38 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 
 ```sh
 deb http://elkarbackup.org/apt/ubuntu trusty main
+```
+And update package index files:
+    
+```sh
+apt-get update
+```
+
+#### 4. Install Elkarbackup:
+
+```sh
+apt-get install elkarbackup
+```
+
+### Ubuntu 16.04 LTS
+
+#### 1. Install these recommended packages:
+
+```sh
+apt-get install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2
+```
+Note: remember MySQL admin password!
+
+#### 2. Add package repository key:
+
+```sh
+wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
+```
+
+#### 3. Add this line to your `/etc/apt/sources.list` file:
+
+```sh
+deb http://elkarbackup.org/apt/ubuntu xenial main
 ```
 And update package index files:
     
