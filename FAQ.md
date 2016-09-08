@@ -113,3 +113,9 @@ After ElkarBackup 1.2 you can configure a client with a custom SSH port like 222
 ```
 -p2222
 ```
+
+### Remotely job execution?
+
+After ElkarBackup 1.2 you can "Run now" a job remotely. To do that, you need to generate a token in the client configuration window:
+
+```curl -k -d "token=0602f4a69af07fcb1327cc8d3f1371e7" https://192.168.33.10/client/1/job/1/run```
