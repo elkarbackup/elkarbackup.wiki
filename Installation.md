@@ -128,7 +128,7 @@ apt-get install elkarbackup
 #### 1. Install these recommended packages:
 
 ```sh
-apt-get install debconf php7 php7-cli rsnapshot mysql-server php7-mysql acl bzip2
+apt-get install debconf php7.0 php7.0-cli rsnapshot mysql-server php7.0-mysql acl bzip2
 ```
 Note: remember MySQL admin password!
 
