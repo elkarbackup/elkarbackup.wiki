@@ -3,7 +3,7 @@
 ## Requirements
 First of all, you need to have these packages installed:
 ```
-sudo apt-get install git php5-cli curl acl lintian fakeroot
+sudo apt-get install git php5-cli curl acl lintian fakeroot zip unzip
 ```
 
 ## Package version
