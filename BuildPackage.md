@@ -1,5 +1,12 @@
 # Building Debian package
 
+## Attention! Ubuntu 16.04 package
+Provisionally we have to modify `debian/DEBIAN/control` file to generate an alternative Ubuntu 16.04 package:
+
+```
+Depends: acl, debconf, php, php-cli, rsnapshot, mysql-client, php-mysql, sudo, apache2, php-ssh2
+```
+
 ## Requirements
 First of all, you need to have these packages installed:
 ```
