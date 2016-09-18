@@ -41,10 +41,10 @@ Note: remember MySQL admin password!
 wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 ```
 
-#### 3. Add this line to your `/etc/apt/sources.list` file:
+#### 3. Add elkarbackup repositories:
 
 ```sh
-deb http://elkarbackup.org/apt/debian jessie main
+echo "deb http://elkarbackup.org/apt/ubuntu jessie main" > /etc/apt/sources.list.d/elkarbackup.list
 ```
 And update package index files:
     
@@ -128,7 +128,7 @@ apt-get install elkarbackup
 #### 1. Install these recommended packages:
 
 ```sh
-apt-get install debconf php php-cli rsnapshot mysql-server php-mysql acl bzip2
+apt-get install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2
 ```
 Note: remember MySQL admin password!
 Note: should you have any problem with apt locking issues, have a look at this documented bug in Ubuntu 16.04 and how to solve it (https://github.com/boxcutter/ubuntu/issues/73#issuecomment-231679733)
@@ -139,10 +139,10 @@ Note: should you have any problem with apt locking issues, have a look at this d
 wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 ```
 
-#### 3. Add this line to your `/etc/apt/sources.list` file:
+#### 3. Add the elkarbackup repo:
 
 ```sh
-deb http://elkarbackup.org/apt/ubuntu xenial main
+echo "deb http://elkarbackup.org/apt/ubuntu xenial main" > /etc/apt/sources.list.d/elkarbackup.list
 ```
 And update package index files:
     
