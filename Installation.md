@@ -128,7 +128,7 @@ apt-get install elkarbackup
 #### 1. Install these recommended packages:
 
 ```sh
-apt-get install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2
+apt-get install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2 php-xml
 ```
 Note: remember MySQL admin password!
 Note: should you have any problem with apt locking issues, have a look at this documented bug in Ubuntu 16.04 and how to solve it (https://github.com/boxcutter/ubuntu/issues/73#issuecomment-231679733)
