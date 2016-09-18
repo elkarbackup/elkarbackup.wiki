@@ -20,6 +20,7 @@
 ### Development
 * [Development environment](http://github.com/elkarbackup/elkarbackup/wiki/DevelopmentEnvironment)
 * [Building Debian package](https://github.com/elkarbackup/elkarbackup/wiki/BuildPackage)
+* [Docker container](https://github.com/elkarbackup/elkarbackup/wiki/ElkarbackupDocker)
 
 ### Tricks
 * [Finding files to restore](https://github.com/elkarbackup/elkarbackup/wiki/Finding-files)
