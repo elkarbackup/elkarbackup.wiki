@@ -13,7 +13,7 @@ ENVARS:
 -e ELKARBACKUP_DB_HOST=... (defaults to the IP and port of the linked mysql container)
 -e ELKARBACKUP_DB_USER=... (defaults to "root")
 -e ELKARBACKUP_DB_PASSWORD=... (defaults to the value of the MYSQL_ROOT_PASSWORD environment variable from the linked mysql container)
--e ELKARBACKUP_DB_NAME=... (defaults to "wordpress")
+-e ELKARBACKUP_DB_NAME=... (defaults to "elkarbackup")
 ```
 
 ## What we need: generic installation script
