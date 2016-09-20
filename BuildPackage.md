@@ -9,7 +9,7 @@ Depends: acl, debconf, php, php-cli, rsnapshot, mysql-client, php-mysql, sudo, a
 
 ## Requirements
 First of all, you need to have these packages installed:
-```yaml
+```bash
 # Debian Jessie and Ubuntu 14.04
 apt-get install git php5-cli curl acl lintian fakeroot zip unzip
 
