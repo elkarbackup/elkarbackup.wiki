@@ -10,7 +10,11 @@ Depends: acl, debconf, php, php-cli, rsnapshot, mysql-client, php-mysql, sudo, a
 ## Requirements
 First of all, you need to have these packages installed:
 ```
-sudo apt-get install git php5-cli curl acl lintian fakeroot zip unzip (+ php-xml php-ssh2 for ubuntu16.04)
+# Debian Jessie and Ubuntu 14.04
+apt-get install git php5-cli curl acl lintian fakeroot zip unzip
+
+# Ubuntu 16.04
+sudo apt-get install git curl acl lintian fakeroot zip unzip php-cli php-xml php-ssh2
 ```
 
 ## Package version
