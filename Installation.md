@@ -44,7 +44,7 @@ wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
 #### 3. Add elkarbackup repositories:
 
 ```sh
-echo "deb http://elkarbackup.org/apt/ubuntu jessie main" > /etc/apt/sources.list.d/elkarbackup.list
+echo "deb http://elkarbackup.org/apt/debian main" > /etc/apt/sources.list.d/elkarbackup.list
 ```
 And update package index files:
     
