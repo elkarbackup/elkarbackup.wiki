@@ -19,6 +19,7 @@ In other languages:
  2. [Debian Wheezy 7.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-wheezy-70)
  3. [Ubuntu 14.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1404-lts)
  4. [Ubuntu 16.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1604-lts)
+ 5. [Fedora 24](https://github.com/elkarbackup/elkarbackup/wiki/Installation#fedora-24)
 3. FreeBSD
  1. [FreeNAS](https://github.com/elkarbackup/elkarbackup/wiki/Installation#freenas)
 
@@ -154,6 +155,31 @@ apt-get update
 
 ```sh
 apt-get install elkarbackup
+```
+
+### Fedora 24
+
+#### 1. Install these required packages:
+
+```sh
+$ yum install httpd php mariadb-server rsnapshot zip php-mysql php-xml
+```
+
+#### 2. Configure MySQL root password:
+
+```sh
+$ mysql_secure_installation
+service mariadb start
+```
+
+#### 3. Run ElkarBackup installer:
+
+```sh
+$ bash -c "$(curl -s https://gist.githubusercontent.com/xezpeleta/c5a5fe960b39cfab29e935dd381a4ab2/raw/eb-installer.sh)"
+systemctl restart httpd.service
+
+# Set it to start automatically at boot time
+systemctl enable httpd.service
 ```
 
 ### FreeNAS
