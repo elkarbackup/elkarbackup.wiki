@@ -168,8 +168,8 @@ $ dnf install httpd php mariadb-server rsnapshot zip php-mysql php-xml
 #### 2. Configure MySQL root password:
 
 ```sh
+$ systemctl start mariadb
 $ mysql_secure_installation
-service mariadb start
 ```
 
 #### 3. Run ElkarBackup installer:
