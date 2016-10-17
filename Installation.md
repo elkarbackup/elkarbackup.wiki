@@ -175,7 +175,7 @@ $ mysql_secure_installation
 #### 3. Configure PHP Timezone
 
 ```sh
-$ sed -i "s/date.timezone = .*/date.timezone = Europe\/London/g" /etc/php.ini
+$ sed -i "s/;date.timezone =.*/date.timezone = Europe\/London/g" /etc/php.ini
 ```
 
 #### 4. Run ElkarBackup installer:
