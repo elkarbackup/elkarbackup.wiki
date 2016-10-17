@@ -172,14 +172,20 @@ $ systemctl start mariadb
 $ mysql_secure_installation
 ```
 
-#### 3. Run ElkarBackup installer:
+#### 3. Configure PHP Timezone
+
+```sh
+$ sed -i "s/date.timezone = .*/date.timezone = Europe\/London/g" /etc/php.ini
+```
+
+#### 4. Run ElkarBackup installer:
 
 ```sh
 $ bash -c "$(curl -s https://gist.githubusercontent.com/xezpeleta/c5a5fe960b39cfab29e935dd381a4ab2/raw/eb-installer.sh)"
-systemctl restart httpd.service
+$ systemctl restart httpd.service
 
 # Set it to start automatically at boot time
-systemctl enable httpd.service
+$ systemctl enable httpd.service
 ```
 
 ### FreeNAS
