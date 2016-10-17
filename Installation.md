@@ -182,10 +182,11 @@ $ sed -i "s/date.timezone = .*/date.timezone = Europe\/London/g" /etc/php.ini
 
 ```sh
 $ bash -c "$(curl -s https://gist.githubusercontent.com/xezpeleta/c5a5fe960b39cfab29e935dd381a4ab2/raw/eb-installer.sh)"
-$ systemctl restart httpd.service
 
-# Set it to start automatically at boot time
+# Optional: set it to start automatically at boot time
+$ systemctl enable mariadb
 $ systemctl enable httpd.service
+
 ```
 
 ### FreeNAS
