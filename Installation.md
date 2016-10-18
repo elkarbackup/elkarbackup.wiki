@@ -191,12 +191,13 @@ $ systemctl enable httpd.service
 
 ### CentOS 7
 
-#### 1. Enable REMI repository (needed for upgraded PHP)
+#### 1. Enable REMI repository (PHP 5.6 or higer required)
+
+CentOS 7 provides PHP 5.4, so we need to upgrade it to PHP 5.6 or PHP7
 
 ```sh
-yum install epel-release
-wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
-rpm -Uvh remi-release-7*.rpm
+yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
 yum install yum-utils
 yum-config-manager --enable remi-php56
 ```
@@ -215,7 +216,6 @@ $ systemctl start mariadb
 #### 3. Configure MySQL root password:
 
 ```sh
-$ systemctl start mariadb
 $ mysql_secure_installation
 ```
 
