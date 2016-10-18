@@ -20,6 +20,7 @@ In other languages:
  3. [Ubuntu 14.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1404-lts)
  4. [Ubuntu 16.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1604-lts)
  5. [Fedora 24](https://github.com/elkarbackup/elkarbackup/wiki/Installation#fedora-24)
+ 6. [CentOS 7](https://github.com/elkarbackup/elkarbackup/wiki/Installation#centos-7)
 3. FreeBSD
  1. [FreeNAS](https://github.com/elkarbackup/elkarbackup/wiki/Installation#freenas)
 
@@ -186,8 +187,54 @@ $ bash -c "$(curl -s https://gist.githubusercontent.com/xezpeleta/c5a5fe960b39cf
 # Optional: set it to start automatically at boot time
 $ systemctl enable mariadb
 $ systemctl enable httpd.service
-
 ```
+
+### CentOS 7
+
+#### 1. Enable REMI repository (needed for upgraded PHP)
+
+```sh
+yum install epel-release
+wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
+rpm -Uvh remi-release-7*.rpm
+yum install yum-utils
+yum-config-manager --enable remi-php56
+```
+More info: http://rpms.remirepo.net/wizard/
+
+#### 2. Install the required packages:
+
+```sh
+$ yum install bzip2 httpd mariadb-server rsnapshot zip php php-mysql php-xml php-process
+
+# Start apache and mysql server
+$ systemctl start httpd
+$ systemctl start mariadb
+```
+
+#### 3. Configure MySQL root password:
+
+```sh
+$ systemctl start mariadb
+$ mysql_secure_installation
+```
+
+#### 4. Configure PHP Timezone
+
+```sh
+$ sed -i "s/;date.timezone =.*/date.timezone = Europe\/London/g" /etc/php.ini
+```
+
+#### 5. Run ElkarBackup installer:
+
+```sh
+$ bash -c "$(curl -s https://gist.githubusercontent.com/xezpeleta/c5a5fe960b39cfab29e935dd381a4ab2/raw/eb-installer.sh)"
+
+# Optional: set it to start automatically at boot time
+$ systemctl enable mariadb
+$ systemctl enable httpd.service
+```
+
 
 ### FreeNAS
 
