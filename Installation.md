@@ -163,12 +163,15 @@ apt-get install elkarbackup
 
 ```sh
 $ dnf install httpd php mariadb-server rsnapshot zip php-mysql php-xml php-process
+
+# Start Apache and Mysql server
+$ systemctl start httpd
+$ systemctl start mariadb
 ```
 
 #### 2. Configure MySQL root password:
 
 ```sh
-$ systemctl start mariadb
 $ mysql_secure_installation
 ```
 
