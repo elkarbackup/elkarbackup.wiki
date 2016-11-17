@@ -118,4 +118,12 @@ After ElkarBackup 1.2 you can configure a client with a custom SSH port like 222
 
 After ElkarBackup 1.2 you can "Run now" a job remotely. To do that, you need to generate a token in the client configuration window:
 
-```curl -k -d "token=0602f4a69af07fcb1327cc8d3f1371e7" https://192.168.33.10/client/1/job/1/run```
+```sh
+curl -k -d "token=0602f4a69af07fcb1327cc8d3f1371e7" https://192.168.33.10/client/1/job/1/run
+```
+
+### I don't remember root's password. Is there any way to reset the password?
+
+```sh
+/usr/share/elkarbackup/app/console elkarbackup:create_admin --reset
+```
