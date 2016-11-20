@@ -1,17 +1,4 @@
-In other languages:
 
-<table>
-    <tr>
-        <td>Euskara</td>
-        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Instalazioa">Instalazioa</a></td>
-    </tr>
-    <tr>
-        <td>Castellano</td>
-        <td><a href="https://github.com/elkarbackup/elkarbackup/wiki/Instalación">Instalación</a></td>
-    </tr>
-</table>
-
-***
 ### Supported systems
 
 1. GNU/Linux
