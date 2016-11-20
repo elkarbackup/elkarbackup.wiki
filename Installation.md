@@ -19,7 +19,7 @@
 #### 1. Install these recommended packages:
 
 ```sh
-apt-get install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2
+apt install debconf php5 php5-cli rsnapshot mysql-server php5-mysql acl bzip2
 ```
 Note: remember MySQL admin password!
 
@@ -37,13 +37,13 @@ echo "deb http://elkarbackup.org/apt/debian main" > /etc/apt/sources.list.d/elka
 And update package index files:
     
 ```sh
-apt-get update
+apt update
 ```
 
 #### 4. Install Elkarbackup:
 
 ```sh
-apt-get install elkarbackup rsnapshot
+apt install elkarbackup rsnapshot
 ```
 
 ***
@@ -116,7 +116,7 @@ apt-get install elkarbackup
 #### 1. Install these recommended packages:
 
 ```sh
-apt-get install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2 php-xml libapache2-mod-php libapache2-mod-php7.0 libssh2-1 mysql-client php-ssh2
+apt install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2 php-xml libapache2-mod-php libapache2-mod-php7.0 libssh2-1 mysql-client php-ssh2
 ```
 Note: remember MySQL admin password!
 Note: should you have any problem with apt locking issues, have a look at this documented bug in Ubuntu 16.04 and how to solve it (https://github.com/boxcutter/ubuntu/issues/73#issuecomment-231679733)
@@ -135,13 +135,13 @@ echo "deb http://elkarbackup.org/apt/ubuntu xenial main" > /etc/apt/sources.list
 And update package index files:
     
 ```sh
-apt-get update
+apt update
 ```
 
 #### 4. Install Elkarbackup:
 
 ```sh
-apt-get install elkarbackup
+apt install elkarbackup
 ```
 
 ### Fedora 24
