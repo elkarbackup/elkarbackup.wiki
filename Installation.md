@@ -231,7 +231,12 @@ ElkarBackup docker repo in Docker Hub: https://hub.docker.com/r/elkarbackup/elka
 
 ### After the installation
 
-Now you can access to Elkarbackup with: [http://ip-address/elkarbackup/app.php/login](http://ip-address/elkarbackup/app.php/login) (root/root)
+Now you can access to Elkarbackup using the following URL:
+- [http://ip-address/elkarbackup/app.php/login](http://ip-address/elkarbackup/app.php/login)
+- [https://ip-address](https://ip-address/e)
+
+Default user: root
+Default password: root
 
 **Note**: you can also use the address [http://elkarbackup](http://elkarbackup) but first you need to add your IP/name to your DNS/hosts file.
 
