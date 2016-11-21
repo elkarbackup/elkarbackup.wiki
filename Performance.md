@@ -22,3 +22,6 @@ Recommended params:
 
 -T
 ```
+
+
+More info: https://gist.github.com/KartikTalwar/4393116
