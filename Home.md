@@ -24,3 +24,4 @@
 
 ### Tricks
 * [Finding files to restore](https://github.com/elkarbackup/elkarbackup/wiki/Finding-files)
+* [Performance](https://github.com/elkarbackup/elkarbackup/wiki/Performance)
