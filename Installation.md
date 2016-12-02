@@ -195,7 +195,7 @@ More info: http://rpms.remirepo.net/wizard/
 #### 2. Install the required packages:
 
 ```sh
-$ yum install bzip2 httpd mariadb-server rsnapshot zip unzip git php php-mysql php-xml php-process
+$ yum install bzip2 httpd mariadb-server rsnapshot zip unzip which git php php-mysql php-xml php-process
 
 # Start apache and mysql server
 $ systemctl start httpd
