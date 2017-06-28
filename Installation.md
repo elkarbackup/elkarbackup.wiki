@@ -2,17 +2,57 @@
 ### Supported systems
 
 1. GNU/Linux
+ 1. [Debian Stretch 9.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-stretch-90)
  1. [Debian Jessie 8.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-jessie-80)
- 2. [Debian Wheezy 7.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-wheezy-70)
- 3. [Ubuntu 14.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1404-lts)
- 4. [Ubuntu 16.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1604-lts)
- 5. [Fedora 24](https://github.com/elkarbackup/elkarbackup/wiki/Installation#fedora-24)
- 6. [CentOS 7](https://github.com/elkarbackup/elkarbackup/wiki/Installation#centos-7)
-2. [Docker](https://github.com/elkarbackup/elkarbackup/wiki/Installation#docker)
+ 1. [Debian Wheezy 7.0](https://github.com/elkarbackup/elkarbackup/wiki/Installation#debian-wheezy-70)
+ 1. [Ubuntu 14.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1404-lts)
+ 1. [Ubuntu 16.04](https://github.com/elkarbackup/elkarbackup/wiki/Installation#ubuntu-1604-lts)
+ 1. [Fedora 24](https://github.com/elkarbackup/elkarbackup/wiki/Installation#fedora-24)
+ 1. [CentOS 7](https://github.com/elkarbackup/elkarbackup/wiki/Installation#centos-7)
+1. [Docker](https://github.com/elkarbackup/elkarbackup/wiki/Installation#docker)
 
 [After the installation](https://github.com/elkarbackup/elkarbackup/wiki/Installation#after-the-installation)
 
 ***
+
+### Debian Stretch (9.0)
+
+#### 1. Install these recommended packages:
+
+```sh
+apt install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2 php-xml libapache2-mod-php libapache2-mod-php7.0 libssh2-1 mysql-client php-ssh2
+```
+#### 2. Configure MySQL root password:
+
+```sh
+$ mysql_secure_installation
+```
+
+#### 3. Add package repository key:
+
+```sh
+wget -O - http://elkarbackup.org/apt/archive.gpg.key | apt-key add -
+```
+
+#### 4. Add elkarbackup repositories:
+
+```sh
+echo "deb http://elkarbackup.org/apt/debian stretch main" > /etc/apt/sources.list.d/elkarbackup.list
+```
+And update package index files:
+    
+```sh
+apt update
+```
+
+#### 5. Install Elkarbackup:
+
+```sh
+apt install elkarbackup rsnapshot
+```
+
+***
+
 
 ### Debian Jessie (8.0)
 
@@ -119,7 +159,6 @@ apt-get install elkarbackup
 apt install debconf php php-cli rsnapshot apache2 mysql-server php-mysql acl bzip2 php-xml libapache2-mod-php libapache2-mod-php7.0 libssh2-1 mysql-client php-ssh2
 ```
 Note: remember MySQL admin password!
-Note: should you have any problem with apt locking issues, have a look at this documented bug in Ubuntu 16.04 and how to solve it (https://github.com/boxcutter/ubuntu/issues/73#issuecomment-231679733)
 
 #### 2. Add package repository key:
 
