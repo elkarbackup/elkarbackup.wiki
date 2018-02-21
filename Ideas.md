@@ -1,10 +1,12 @@
 ## Installation and Packaging
-  - DEB source package (basically to obtain automatic builds in launchpad etc)
+  - Make it compatible with other database engines (Postgres, SQLite, etc)
+  - Create DEB source package (basically to obtain automatic builds in launchpad etc)
   - Improve universal installer (support for migrations)
-  - RPM package for Centos
+  - Create RPM package for Fedora, Centos
 
 ## Core
   - [API](API)
+  - Migrate to Symfony 3.4 (LTS until 2020)
   - Improve main dashboard (showClients) JS code (waiting for the API)
   - (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API) 
 
