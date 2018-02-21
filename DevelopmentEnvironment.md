@@ -36,7 +36,7 @@ services:
       - ./elkarbackup-source:/usr/local/elkarbackup
 ```
 
-By default it will pull the latest development version from our GitHub. If you already forked elkarbackup repository, you can change the EB_VERSION envar using your own fork git-URL.
+By default it will pull the latest development version from our GitHub. If you already forked the elkarbackup repository, you can change the EB_VERSION envar using your own fork git-URL.
 
 Now, run the following command:
 
