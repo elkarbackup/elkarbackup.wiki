@@ -1,7 +1,3 @@
-
-### Try it!
-* [Download demo VM](https://github.com/elkarbackup/elkarbackup/wiki/DownloadVirtualMachine)
-
 ### Installation and Configuration
 * [Installation](https://github.com/elkarbackup/elkarbackup/wiki/Installation)
 * [Configuration](https://github.com/elkarbackup/elkarbackup/wiki/Configuration)
