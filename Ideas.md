@@ -1,7 +1,7 @@
 ## Installation and Packaging
   - Make it compatible with other database engines (Postgres, SQLite, etc)
   - Create DEB source package (basically to obtain automatic builds in launchpad etc)
-  - Improve universal installer (support for migrations)
+  - Improve universal installer (support for upgrades/migrations)
   - Create RPM package for Fedora, Centos
 
 ## Core
