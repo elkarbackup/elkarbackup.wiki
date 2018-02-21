@@ -39,3 +39,6 @@
 ## Reports & Statistics
 - HTML e-mail alerts (optional, but enabled by default)
 - Weekly reports: health status, failed backupts, storage(s) usage...
+
+## Documentation
+- Merge the Elkarbackup built-in documentation with the one in elkarbackup-docs?
