@@ -14,12 +14,12 @@
 - Import/Export clients or jobs (waiting for the API) (#243)
 
 ## Backups
-- Run multiple backups at a time (#176) https://img.shields.io/badge/status-work--in--progress-green.svg
+- Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 - Enable different SSH keypair per client (#157)
 - Backup jobs with permissions/ownership (#201)
 
 ## Storage
-- Multiple backup locations (#149) https://img.shields.io/badge/status-work--in--progress-green.svg
+- Multiple backup locations (#149) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 
 ## Restore
 - Auto-restore in the client
