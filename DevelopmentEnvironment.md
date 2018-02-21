@@ -7,7 +7,7 @@
 - acl
 
 ### Docker-compose
-Into your elkarbackup development directory (empty by the moment), create the file `docker-compose.yml` with the following content:
+In your elkarbackup development directory (empty by the moment), create the file `docker-compose.yml` with the following content:
 
 ```yaml
 version: '2'
