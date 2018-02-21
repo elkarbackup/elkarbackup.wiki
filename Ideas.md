@@ -6,7 +6,7 @@
 - Create RPM package for Fedora, Centos
 
 ## Core
-- [API](API)
+- [API](API) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 - Parameters, Settings and User Preferences (#236)
 - Migrate to Symfony 3.4 (LTS until 2020)
 - Improve main dashboard (showClients) JS code (waiting for the API)
@@ -14,12 +14,12 @@
 - Import/Export clients or jobs (waiting for the API) (#243)
 
 ## Backups
-- Run multiple backups at a time (#176)
+- Run multiple backups at a time (#176) https://img.shields.io/badge/status-work--in--progress-green.svg
 - Enable different SSH keypair per client (#157)
 - Backup jobs with permissions/ownership (#201)
 
 ## Storage
-- Multiple backup locations (#149)
+- Multiple backup locations (#149) https://img.shields.io/badge/status-work--in--progress-green.svg
 
 ## Restore
 - Auto-restore in the client
