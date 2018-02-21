@@ -11,7 +11,14 @@
   - (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API) 
 
 ## Scripts
-* Custom environment variables for scripts #196
-* Option to show/add directly community scripts (from elkarbackup-scripts)
-* Script idea: copy files encrypted to a custom directory
-* Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
+  - Custom environment variables for scripts #196
+  - Option to show/add directly community scripts (from elkarbackup-scripts)
+  - Script idea: copy files encrypted to a custom directory
+  - Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
+
+## Logs
+  - Live log streaming (waiting for the API)
+
+## Reports & Statistics
+  - HTML e-mail alerts (optional, but enabled by default)
+  - Weekly reports: health status, failed backupts, storage(s) usage...
