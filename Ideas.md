@@ -1,24 +1,29 @@
 ## Installation and Packaging
-  - Make it compatible with other database engines (Postgres, SQLite, etc)
-  - Create DEB source package (basically to obtain automatic builds in launchpad etc)
-  - Improve universal installer (support for upgrades/migrations)
-  - Create RPM package for Fedora, Centos
+- Make it compatible with other database engines (Postgres, SQLite, etc)
+- Create DEB source package (basically to obtain automatic builds in launchpad etc)
+- Improve universal installer (support for upgrades/migrations)
+- Create RPM package for Fedora, Centos
 
 ## Core
-  - [API](API)
-  - Migrate to Symfony 3.4 (LTS until 2020)
-  - Improve main dashboard (showClients) JS code (waiting for the API)
-  - (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API) 
+- [API](API)
+- Parameters, Settings and User Preferences (#236)
+- Migrate to Symfony 3.4 (LTS until 2020)
+- Improve main dashboard (showClients) JS code (waiting for the API)
+- (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API) 
 
 ## Scripts
-  - Custom environment variables for scripts #196
-  - Option to show/add directly community scripts (from elkarbackup-scripts)
-  - Script idea: copy files encrypted to a custom directory
-  - Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
+- Custom environment variables for scripts #196
+- Option to show/add directly community scripts (from elkarbackup-scripts)
+- Script idea: copy files encrypted to a custom directory
+- Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
+
+## Users
+- User account groups with specific permissions (#202)
+- LDAP integration (#215)
 
 ## Logs
-  - Live log streaming (waiting for the API)
+- Live log streaming (waiting for the API)
 
 ## Reports & Statistics
-  - HTML e-mail alerts (optional, but enabled by default)
-  - Weekly reports: health status, failed backupts, storage(s) usage...
+- HTML e-mail alerts (optional, but enabled by default)
+- Weekly reports: health status, failed backupts, storage(s) usage...
