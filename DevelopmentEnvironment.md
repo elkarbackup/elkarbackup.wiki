@@ -1,5 +1,71 @@
-## Prepare the development environment
+# Prepare the development environment
 
+## Method 1: using Docker
+### Requirements
+- docker-ce (17.12.0) downloaded from [Docker repositories](https://docs.docker.com/install/)
+- docker-compose installed from [docker-compose](https://docs.docker.com/compose/)
+- acl
+
+### Docker-compose
+Into your elkarbackup development directory, create the file `docker-compose.yml` with the following content:
+
+```yaml
+version: '2'
+
+services:
+
+  db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: changeme
+
+  elkarbackup:
+    image: elkarbackup/elkarbackup:dev
+    ports:
+      - 80:80
+      - 443:443
+    links:
+      - db
+    depends_on:
+      - db
+    environment:
+      EB_DB_PASSWORD: changeme
+      EB_PATH: /usr/local/elkarbackup
+      EB_VERSION: https://github.com/elkarbackup/elkarbackup.git
+    volumes:
+      - ./src:/usr/local/elkarbackup
+```
+
+By default it will pull the latest development version from our GitHub. If you already forked elkarbackup repository, you can change the EB_VERSION envar using your own fork git-URL.
+
+Now, run the following command:
+
+```
+$ docker-compose up
+```
+
+It will start the ElkarBackup installation inside the container. Once the installation is finished, you can access to the web UI using the address: http://localhost/elkarbackup/
+
+- You will found the source in ./src (outside the container) and /usr/local/elkarbackup (inside the container)
+- By default this directory will be own by `root`, so if you want to use your text editor with your own user, you must change the permissions to the source files: `sudo setfacl -R -m u:$(id -un):rwx src/`
+- Do you want to run symfony commands? Try this: `docker-compose exec elkarbackup /usr/local/elkarbackup/app/console/ cache:clear`
+
+Finally:
+```sh
+# Stop the containers
+docker-compose stop
+
+# Start the containers
+docker-compose start
+
+# Delete the containers
+docker-compose down
+
+# Recreate the containers
+docker-compose up
+```
+
+## Method 2: using Vagrant and ansible (deprecated)
 ### Requirements
 We need the following tools installed to prepare our development environment in a VM
 * VirtualBox 4.1 or higher
