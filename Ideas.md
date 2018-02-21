@@ -10,7 +10,7 @@
 - Migrate to Symfony 3.4 (LTS until 2020)
 - Improve main dashboard (showClients) JS code (waiting for the API)
 - (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API)
-- Import/Export clients or jobs (waiting for the API)
+- Import/Export clients or jobs (waiting for the API) (#243)
 
 ## Backups
 - Run multiple backups at a time (#176)
