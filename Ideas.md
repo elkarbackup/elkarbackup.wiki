@@ -9,7 +9,7 @@
 - Parameters, Settings and User Preferences (#236)
 - Migrate to Symfony 3.4 (LTS until 2020)
 - Improve main dashboard (showClients) JS code (waiting for the API)
-- (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API)
+- Websocket support: live status update, live log streaming, etc (waiting for the API) [[1](http://socketo.me/)]
 - Import/Export clients or jobs (waiting for the API) (#243)
 
 ## Backups
