@@ -7,7 +7,7 @@
 - acl
 
 ### Docker-compose
-Into your elkarbackup development directory (empty by the momet), create the file `docker-compose.yml` with the following content:
+Into your elkarbackup development directory (empty by the moment), create the file `docker-compose.yml` with the following content:
 
 ```yaml
 version: '2'
@@ -33,7 +33,7 @@ services:
       EB_PATH: /usr/local/elkarbackup
       EB_VERSION: https://github.com/elkarbackup/elkarbackup.git
     volumes:
-      - ./src:/usr/local/elkarbackup
+      - ./elkarbackup-source:/usr/local/elkarbackup
 ```
 
 By default it will pull the latest development version from our GitHub. If you already forked elkarbackup repository, you can change the EB_VERSION envar using your own fork git-URL.
@@ -46,8 +46,8 @@ $ docker-compose up
 
 It will start the ElkarBackup installation inside the container. Once the installation is finished, you can access to the web UI using the address: http://localhost/elkarbackup/
 
-- You will found the source in ./src (outside the container) and /usr/local/elkarbackup (inside the container)
-- By default this directory will be own by `root`, so if you want to use your text editor with your own user, you must change the permissions to the source files: `sudo setfacl -R -m u:$(id -un):rwx src/`
+- You will find the source in `./elkarbackup-source` directory (outside the container, in your current directory) and `/usr/local/elkarbackup` (inside the container)
+- By default this directory will be owned by `root`, so if you want to use your text editor with your user, you must change the permissions to the : `sudo setfacl -R -m u:$(id -un):rwx elkarbackup-source/src/`
 - Do you want to run symfony commands? Try this: `docker-compose exec elkarbackup /usr/local/elkarbackup/app/console/ cache:clear`
 
 Finally:
