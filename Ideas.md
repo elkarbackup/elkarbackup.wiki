@@ -11,6 +11,17 @@
 - Improve main dashboard (showClients) JS code (waiting for the API)
 - (Optional) Websocket support: live status update, live log streaming, etc (waiting for the API) 
 
+## Backups
+- Run multiple backups at a time (#176)
+- Enable different SSH keypair per client (#157)
+- Backup jobs with permissions/ownership (#201)
+
+## Storage
+- Multiple backup locations (#149)
+
+# Restore
+- Auto-restore in the client
+
 ## Scripts
 - Custom environment variables for scripts #196
 - Option to show/add directly community scripts (from elkarbackup-scripts)
