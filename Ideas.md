@@ -19,7 +19,7 @@
 ## Storage
 - Multiple backup locations (#149)
 
-# Restore
+## Restore
 - Auto-restore in the client
 
 ## Scripts
