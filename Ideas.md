@@ -42,4 +42,5 @@
 - Weekly reports: health status, failed backupts, storage(s) usage...
 
 ## Documentation
+- Update the installation instructions in docs.elkarbackup.org
 - Merge the Elkarbackup built-in documentation with the one in elkarbackup-docs?
