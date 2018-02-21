@@ -1,15 +1,9 @@
 # Roadmap
 
-## 1.1.x
-* Scripts
- * ~~New environment variables~~
-* UI improvements
- * ~~Main window: add new Run Now button~~
- * ~~Client and job edition: improve script selector~~
- * ~~Client and job edition: remove multiple job edition~~
- * ~~Policies: improve error messages~~
- * ~~Support for custom SSH args (custom port)~~
-
+## 1.3.x
+* Multiple backup locations #157
+* API for everything #260
+* Maybe: Run multiple backups at a time #176
 
 ## 1.2.x
 * ~~Update Symfony version to 1.8 LTS until Nov. 2018 (PR [#117](https://github.com/elkarbackup/elkarbackup/pull/117))~~
@@ -25,3 +19,13 @@
 * ~~Grey buttons~~
 * Hideable help panel
 * Not sure: Real-time job and log status (with Socket.io?)
+
+## 1.1.x
+* Scripts
+ * ~~New environment variables~~
+* UI improvements
+ * ~~Main window: add new Run Now button~~
+ * ~~Client and job edition: improve script selector~~
+ * ~~Client and job edition: remove multiple job edition~~
+ * ~~Policies: improve error messages~~
+ * ~~Support for custom SSH args (custom port)~~
