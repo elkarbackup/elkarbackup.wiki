@@ -12,6 +12,6 @@
 
 ## Scripts
 * Custom environment variables for scripts #196
-* Option to show/add directly community scripts (from the project elkarbackup-scripts)
+* Option to show/add directly community scripts (from elkarbackup-scripts)
 * Script idea: copy files encrypted to a custom directory
 * Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
