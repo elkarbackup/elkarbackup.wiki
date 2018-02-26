@@ -1,5 +1,6 @@
 ## Development
 - Add Travis CI build checks
+- Add some tests
 
 ## Installation and Packaging
 - Make it compatible with other database engines (Postgres, SQLite, etc)
