@@ -1,3 +1,6 @@
+## Development
+- Add Travis CI build checks
+
 ## Installation and Packaging
 - Make it compatible with other database engines (Postgres, SQLite, etc)
 - Make it compatible with other web servers (Nginx)
