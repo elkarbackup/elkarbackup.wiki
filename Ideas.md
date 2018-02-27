@@ -16,6 +16,7 @@
 - Improve main dashboard (showClients) JS code (waiting for the API)
 - Websocket support: live status update, live log streaming, etc (waiting for the API) [[1](http://socketo.me/)]
 - Import/Export clients or jobs (waiting for the API) (#243)
+- Support new languages (russian, french, etc)
 
 ## Backups
 - Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
