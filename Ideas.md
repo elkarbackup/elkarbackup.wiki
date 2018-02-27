@@ -1,5 +1,5 @@
 ## Development
-- Add Travis CI build checks
+- ~~Add Travis CI build checks~~ (PR #272)
 - Add some tests
 
 ## Installation and Packaging
