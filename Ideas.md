@@ -45,7 +45,8 @@
 
 ## Reports & Statistics
 - HTML e-mail alerts (optional, but enabled by default)
-- Weekly reports: health status, failed backups, storage(s) usage...
+- ElkarReportsBundle: health status, failed backups, storage(s) usage...
+- Weekly reports by email
 
 ## Documentation
 - Update the installation instructions in docs.elkarbackup.org
