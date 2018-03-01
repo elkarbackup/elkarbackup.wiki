@@ -8,6 +8,7 @@
 - Create DEB source package (basically to obtain automatic builds in launchpad etc)
 - Improve universal installer (support for upgrades/migrations)
 - Create RPM package for Fedora, Centos
+- Linux/Windows client installer and/or agent
 
 ## Core
 - Build a RESTful API ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
