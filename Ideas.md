@@ -1,5 +1,5 @@
 ## Development
-- ~~Add Travis CI build checks~~ DONE (PR #272)
+- ~~Add Travis CI build checks~~ DONE ([PR #272](https://github.com/elkarbackup/elkarbackup/pull/272))
 - Add some tests
 
 ## Installation and Packaging
@@ -25,7 +25,7 @@
 - Backup jobs with permissions/ownership (#201)
 
 ## Storage
-- ~~Multiple backup locations (#149)~~ DONE (PR #149)
+- ~~Multiple backup locations (#149)~~ DONE ([PR #273](https://github.com/elkarbackup/elkarbackup/pull/273))
 
 ## Restore
 - Auto-restore in the client
