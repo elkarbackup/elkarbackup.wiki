@@ -1,5 +1,5 @@
 ## Development
-- ~~Add Travis CI build checks~~ (PR #272)
+- ~~Add Travis CI build checks~~ DONE (PR #272)
 - Add some tests
 
 ## Installation and Packaging
@@ -17,7 +17,7 @@
 - Improve main dashboard (showClients) JS code (waiting for the API)
 - Websocket support: live status update, live log streaming, etc (waiting for the API) [[1](http://socketo.me/)]
 - Import/Export clients or jobs (waiting for the API) (#243)
-- ~~Support new languages (russian, french, etc) and enable~~ [Crowdin](https://crowdin.com/project/elkarbackup)
+- ~~Upload de strings to a translation platform~~ DONE ([Crowdin](https://crowdin.com/project/elkarbackup))
 
 ## Backups
 - Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
@@ -25,7 +25,7 @@
 - Backup jobs with permissions/ownership (#201)
 
 ## Storage
-- Multiple backup locations (#149) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
+- ~~Multiple backup locations (#149)~~ DONE (PR #149)
 
 ## Restore
 - Auto-restore in the client
@@ -35,6 +35,7 @@
 - Option to show/add directly community scripts (from elkarbackup-scripts)
 - Script idea: copy files encrypted to a custom directory
 - Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
+- Script idea: copy config from a industrial PLC
 
 ## Users
 - User account groups with specific permissions (#202)
