@@ -8,6 +8,7 @@
 - Create DEB source package (basically to obtain automatic builds in launchpad etc)
 - Improve universal installer (support for upgrades/migrations)
 - Create RPM package for Fedora, Centos
+- Create Ubuntu Snap package
 - Linux/Windows client installer and/or agent
 
 ## Core
@@ -23,6 +24,7 @@
 - Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 - Enable different SSH keypair per client (#157)
 - Backup jobs with permissions/ownership (#201)
+- I+D: support [sshync](https://github.com/mateogianolio/sshync) instead of `rsnapshot sync` for large file volumes
 
 ## Storage
 - ~~Multiple backup locations (#149)~~ DONE ([PR #273](https://github.com/elkarbackup/elkarbackup/pull/273))
