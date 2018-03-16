@@ -9,6 +9,7 @@
 - Improve universal installer (support for upgrades/migrations)
 - Create RPM package for Fedora, Centos
 - Create Ubuntu Snap package
+- RaspberryPi image with ResinOS
 - Linux/Windows client installer and/or agent
 
 ## Core
