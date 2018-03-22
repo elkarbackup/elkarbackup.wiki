@@ -21,6 +21,9 @@
 - Import/Export clients or jobs (waiting for the API) (#243)
 - ~~Upload de strings to a translation platform~~ DONE ([Crowdin](https://crowdin.com/project/elkarbackup))
 
+## Login
+- Support for 2FA (Google Authenticator, etc)
+
 ## Backups
 - Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 - Enable different SSH keypair per client (#157)
