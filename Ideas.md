@@ -1,6 +1,7 @@
 ## Development
 - ~~Add Travis CI build checks~~ DONE ([PR #272](https://github.com/elkarbackup/elkarbackup/pull/272))
 - Add some tests
+- Clean up JS code
 
 ## Installation and Packaging
 - Make it compatible with other database engines (Postgres, SQLite, etc)
