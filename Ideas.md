@@ -34,7 +34,7 @@
 - ~~Multiple backup locations (#149)~~ DONE ([PR #273](https://github.com/elkarbackup/elkarbackup/pull/273))
 
 ## Restore
-- Auto-restore in the client
+- Auto-restore in the client ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 
 ## Scripts
 - Custom environment variables for scripts #196
