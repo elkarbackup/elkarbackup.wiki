@@ -27,7 +27,7 @@
 - Support for 2FA (Google Authenticator, etc)
 
 ## Backups
-- Run multiple backups at a time (#176) ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
+- ~~Run multiple backups at a time (#176)~~ DONE 
 - Enable different SSH keypair per client (#157)
 - Backup jobs with permissions/ownership (#201)
 - I+D: support [sshync](https://github.com/mateogianolio/sshync) instead of `rsnapshot sync` for large file volumes
