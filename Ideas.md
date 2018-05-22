@@ -44,6 +44,7 @@
 - Script idea: copy files encrypted to a custom directory
 - Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
 - Script idea: copy config from a industrial PLC
+- Script idea: backup config from network devices (Cisco/Fortigate/F5) (#287)
 
 ## Users
 - User account groups with specific permissions (#202)
