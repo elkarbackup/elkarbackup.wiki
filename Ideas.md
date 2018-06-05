@@ -24,7 +24,7 @@
 - ~~Upload de strings to a translation platform~~ DONE ([Crowdin](https://crowdin.com/project/elkarbackup))
 
 ## Login
-- Support for 2FA (Google Authenticator, etc)
+- Support for 2FA (webauthn / U2F)
 
 ## Backups
 - ~~Run multiple backups at a time (#176)~~ DONE 
@@ -39,7 +39,8 @@
 - Auto-restore in the client ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
 
 ## Scripts
-- Custom environment variables for scripts #196
+- Checkbox to enable/disable *sudo* in the script (disabled by default)
+- Custom environment variables for scripts (only without sudo?) #196
 - Option to show/add directly community scripts (from elkarbackup-scripts)
 - Script idea: copy files encrypted to a custom directory
 - Script idea: upload files to cloud backup services (Google Nearline, Amazon Glacier)
