@@ -62,3 +62,4 @@
 ## Documentation
 - Update the installation instructions in docs.elkarbackup.org
 - Merge the Elkarbackup built-in documentation with the one in elkarbackup-docs?
+- Migrate docs to Sphinx / ReadTheDocs.org? [[1](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/documentation.html)]
