@@ -60,6 +60,6 @@
 - Weekly reports by email
 
 ## Documentation
-- Update the installation instructions in docs.elkarbackup.org
+- ~~Update the installation instructions in docs.elkarbackup.org~~
+- ~~Migrate docs to Sphinx / ReadTheDocs.org? [[1](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/documentation.html)] | or to [Docusaurus](https://docusaurus.io/) (ie. Rookout docs)?~~
 - Merge the Elkarbackup built-in documentation with the one in elkarbackup-docs?
-- Migrate docs to Sphinx / ReadTheDocs.org? [[1](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/documentation.html)] | or to [Docusaurus](https://docusaurus.io/) (ie. Rookout docs)?
