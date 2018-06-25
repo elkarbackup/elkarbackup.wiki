@@ -56,7 +56,7 @@
 
 ## Reports & Statistics
 - HTML e-mail alerts (optional, but enabled by default)
-- ElkarReportsBundle: health status, failed backups, storage(s) usage...
+- ElkarReportsBundle: health status, failed backups, storage(s) usage... (Kibana dashboard?)
 - Weekly reports by email
 
 ## Documentation
