@@ -57,7 +57,8 @@
 
 ## Reports & Statistics
 - HTML e-mail alerts (optional, but enabled by default)
-- ElkarReportsBundle: health status, failed backups, storage(s) usage... (Kibana dashboard?)
+- Export backup statistics in JSON format (ElasticSearch, InfluxDB)
+- ElkarReportsBundle: health status, failed backups, storage(s) usage, files transferred, size, etc... (with InfluxDB?)
 - Weekly reports by email
 
 ## Documentation
