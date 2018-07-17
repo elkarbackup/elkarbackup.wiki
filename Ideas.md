@@ -34,9 +34,10 @@
 
 ## Storage
 - ~~Multiple backup locations (#149)~~ DONE ([PR #273](https://github.com/elkarbackup/elkarbackup/pull/273))
+- Support external storages (i.e. USB disk, not always connected) to copy/export backups
 
 ## Restore
-- Auto-restore in the client ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
+- ~~Auto-restore in the client~~ DONE (#301)
 
 ## Scripts
 - Checkbox to enable/disable *sudo* in the script (disabled by default)
