@@ -96,6 +96,8 @@ su - elkarbackup
 app/console elkarbackup:tick "2018-10-15 21:00"
 ```
 
+The above command will run all the backup jobs corresponding to that day and time.
+
 _**Note**: the old run_job command has been deprecated since v1.3.0_
 
 ### Can I stop a backup job from command line?
