@@ -85,9 +85,9 @@ You can also use `?`: ```/tmp/Documents?and?Settings```
 
 ### Is there a way to run a job from the command line?
 
-Currently, we only support the "**Enqueue now**" option from web UI. It allows you to add one or multiple jobs to the queue (check de __Status__ window). The scheduler will start running in less than a minute.
+Currently, we only support the "**Enqueue now**" option from web UI. It allows you to add one or multiple jobs to the queue (check de [Status](https://docs.elkarbackup.org/docs/backup-status.html) window). The scheduler will start running in less than a minute.
 
-__**Note**: the __Enqueue now__ option will only run the lowest retain level (the one that syncs). It can provoke a [backup rotation](https://docs.elkarbackup.org/docs/policies-schedule.html) in that level, meaning the loose of relevant information.__
+_**Note**: the __Enqueue now__ option will only run the lowest retain level (the one that syncs). It can provoke a [backup rotation](https://docs.elkarbackup.org/docs/policies-schedule.html) in that level, meaning the loose of relevant information._
 
 Alternatively, you can test your policies passing the "**tick**" command a specific date and time:
 
@@ -96,7 +96,7 @@ su - elkarbackup
 app/console elkarbackup:tick "2018-10-15 21:00"
 ```
 
-__**Note**: the old run_job command has been deprecated since v1.3.0__
+_**Note**: the old run_job command has been deprecated since v1.3.0_
 
 ### Can I stop a backup job from command line?
 
