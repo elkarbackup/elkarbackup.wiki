@@ -8,7 +8,6 @@
 - Make it compatible with other database engines (Postgres, SQLite, etc)
 - Make it compatible with other web servers (Nginx)
 - Create DEB source package (basically to obtain automatic builds in launchpad etc)
-- Improve universal installer (support for upgrades/migrations)
 - Create RPM package for Fedora, Centos
 - Create Ubuntu Snap package
 - RaspberryPi image with ResinOS
