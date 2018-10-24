@@ -12,6 +12,7 @@
 - Create Ubuntu Snap package
 - RaspberryPi image with ResinOS
 - Linux/Windows client installer and/or agent
+- Modify create_admin command to accept the password as argument (nowadays is hardcoded)
 
 ## Core
 - Build a RESTful API ![](https://img.shields.io/badge/status-work--in--progress-green.svg)
