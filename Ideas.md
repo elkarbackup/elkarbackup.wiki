@@ -30,7 +30,7 @@
 - ~~Run multiple backups at a time (#176)~~ DONE 
 - Enable different SSH keypair per client (#157)
 - Backup jobs with permissions/ownership (#201)
-- I+D: support [sshync](https://github.com/mateogianolio/sshync) or [syncthing](https://github.com/syncthing/syncthing) like solution instead of `rsnapshot sync` for large file volumes with high frequency
+- I+D: support [sshync](https://github.com/mateogianolio/sshync), [syncthing](https://github.com/syncthing/syncthing) or [irsync](https://imti.co/raspberry-pi-rsync-interval/) like solution instead of `rsnapshot sync` for large file volumes with high frequency
 
 ## Storage
 - ~~Multiple backup locations (#149)~~ DONE ([PR #273](https://github.com/elkarbackup/elkarbackup/pull/273))
