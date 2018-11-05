@@ -56,6 +56,7 @@
 - Live log streaming (waiting for the API)
 
 ## Reports & Statistics
+- Email alerts: test email button in settings
 - HTML e-mail alerts (optional, but enabled by default)
 - Export backup statistics in JSON format (ElasticSearch, InfluxDB)
 - ElkarReportsBundle: health status, failed backups, storage(s) usage, files transferred, size, etc... (with InfluxDB?)
