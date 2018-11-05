@@ -3,6 +3,7 @@
 - Add some tests
 - Clean up JS code
 - Implement a service (with common actions) and Voters
+- Support debug logs (disabled by default)
 
 ## Installation and Packaging
 - Make it compatible with other database engines (Postgres, SQLite, etc)
