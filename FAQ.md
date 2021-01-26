@@ -108,7 +108,7 @@ The above command will run all the backup jobs corresponding to that day and tim
 
 _**Note**: the old run_job command has been deprecated since v1.3.0_
 
-_**Note**: if you run the "Tick" command without any argument (no date and time specified), it will take the current date and time by default. In those cases, take into account that some jobs might be executed more than once if the job takes less than a minute, as this "Tick" command is executed by CRON every minute by default._
+_**Note**: if you run the "Tick" command without any argument (no date and time specified), it will take the current date and time by default. In those cases, take into account that the "Tick" command might be launched more than once in the same minute and it will enqueue the same jobs again, as this "Tick" command is executed by CRON every minute by default._
 
 ### Is it possible to limit the used bandwidth?
 
