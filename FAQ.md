@@ -10,7 +10,7 @@ You need to copy Public Key to the client ([+info](https://docs.elkarbackup.org/
 
 After editing '_parameters.yml_' you must clear the cache:
 
-    /usr/share/elkarbackup/app/console cache:clear --env=prod
+    /usr/share/elkarbackup/bin/console cache:clear --env=prod
 
 ### Job finished with error "File has vanished"
 
