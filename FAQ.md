@@ -101,7 +101,7 @@ Alternatively, you can test your policies passing the "**tick**" command a speci
 
 ```
 su - elkarbackup
-app/console elkarbackup:tick "2018-10-15 21:00"
+bin/console elkarbackup:tick "2018-10-15 21:00"
 ```
 
 The above command will run all the backup jobs corresponding to that day and time.
@@ -137,5 +137,5 @@ curl -k -d "token=0602f4a69af07fcb1327cc8d3f1371e7" https://192.168.33.10/client
 ### I don't remember root's password. Is there any way to reset the password?
 
 ```sh
-/usr/share/elkarbackup/app/console elkarbackup:create_admin --reset
+/usr/share/elkarbackup/bin/console elkarbackup:create_admin --reset
 ```
