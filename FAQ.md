@@ -110,22 +110,6 @@ _**Note**: the old run_job command has been deprecated since v1.3.0_
 
 _**Note**: if you run the "Tick" command without any argument (no date and time specified), it will take the current date and time by default. In those cases, take into account that the "Tick" command might be launched more than once in the same minute and it will enqueue the same jobs again._
 
-### Is it possible to limit the used bandwidth?
-
-After ElkarBackup 1.2 you can add custom Rsync parameters and yes, you can limit the bandwidth adding this to the "_**Rsync long args**_" (under the client edition screen):
-
-```
---bwlimit=200
-```
-
-### Can we use a non-standard SSH port in the client?
-
-After ElkarBackup 1.2 you can configure a client with a custom SSH port like 2222. You should add the following parameter in the "_**SSH args**_" (under the client edition screen):
-
-```
--p2222
-```
-
 ### Remotely job execution?
 
 After ElkarBackup 1.2 you can "Run now" a job remotely. To do that, you need to generate a token in the client configuration window:
